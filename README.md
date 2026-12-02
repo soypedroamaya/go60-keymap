@@ -26,9 +26,8 @@ mitades.
 ## Cargar el firmware
 
 El mismo `go60.uf2` va en las dos mitades: primero la derecha, después la
-izquierda. Con el cable en esa mitad y apagada, mantén `T3` + `C3R3` y
-enciéndela; copia `go60.uf2` en la unidad `GO60RHBOOT` o `GO60LHBOOT`. Si el
-nombre del archivo es largo, macOS puede fallar al copiarlo.
+izquierda. Paso a paso, y cómo hacer el reset de fábrica de las dos mitades,
+en [docs/flashing.md](docs/flashing.md).
 
 ---
 
