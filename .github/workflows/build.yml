@@ -12,7 +12,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: moergo-sc/zmk
-          ref: main
+          ref: v26.09 # pinned ZMK tag; bump on purpose, then factory-reset both halves
           path: src
       - uses: cachix/install-nix-action@v25
         with:

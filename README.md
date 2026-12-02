@@ -1,3 +1,37 @@
+# go60-keymap
+
+El layout de mi MoErgo Go60, como código. Parte de
+"Gentleman v3.3 35-keys" (exportado del Layout Editor) y de la plantilla
+oficial [go60-zmk-config](https://github.com/moergo-keyboards/go60-zmk-config).
+Desde aquí se edita el layout; el Layout Editor web ya no es la fuente de verdad.
+
+## Archivos
+
+- `config/go60.keymap`: capas, home row mods, macros y trackpads.
+- `config/go60.conf`: opciones del firmware (por ejemplo, NKRO).
+- `config/default.nix`: compila las dos mitades y las une en un solo `go60.uf2`.
+
+## Compilar
+
+La versión de ZMK está fijada al tag `v26.09` de
+[moergo-sc/zmk](https://github.com/moergo-sc/zmk), en
+`.github/workflows/build.yml` y en `build.sh`. Para cambiarla, cambia los dos
+a la vez y, después de cargar el firmware, haz el factory reset de las dos
+mitades.
+
+- **GitHub Actions:** cada push compila; el `go60.uf2` queda en
+  *Actions → Build → Artifacts*.
+- **Local con Docker (Colima):** `./build.sh` deja `go60.uf2` en la carpeta.
+
+## Cargar el firmware
+
+El mismo `go60.uf2` va en las dos mitades: primero la derecha, después la
+izquierda. Con el cable en esa mitad y apagada, mantén `T3` + `C3R3` y
+enciéndela; copia `go60.uf2` en la unidad `GO60RHBOOT` o `GO60LHBOOT`. Si el
+nombre del archivo es largo, macOS puede fallar al copiarlo.
+
+---
+
 # MoErgo Go60 Custom Configuration for ZMK
 
 ![MoErgo Logo](moergo_logo.png)
