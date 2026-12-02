@@ -189,7 +189,8 @@
 };
 
 &cirque_lh_listener {
-    input-processors = <&zip_xy_scaler 3 2>, <&zip_xy_to_scroll_mapper>, <&zip_click_to_right_click_mapper>;
+    /* Y invert after the scroll mapper: finger down scrolls content down (macOS natural scrolling is off). */
+    input-processors = <&zip_xy_scaler 3 2>, <&zip_xy_to_scroll_mapper>, <&zip_scroll_transform INPUT_TRANSFORM_Y_INVERT>, <&zip_click_to_right_click_mapper>;
 };
 
 /* System behavior and macros */
@@ -374,6 +375,16 @@
                 , <&kp LGUI>;
         };
 
+        /* macOS ABC (US) input source: ñ is the Option+N dead key followed by N. */
+        enye: enye {
+            label = "&ENYE";
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            tap-ms = <30>;
+            wait-ms = <15>;
+            bindings = <&macro_tap &kp LA(N) &kp N>;
+        };
+
         zoom_out: zoom_out {
             label = "&ZOOM_OUT";
             compatible = "zmk,behavior-macro";
@@ -425,6 +436,16 @@
             retro-tap;
         };
 
+        /* Tap: n. Hold: ñ. No retro-tap, so a long press never falls back to n. */
+        ht_enye: ht_enye {
+            compatible = "zmk,behavior-hold-tap";
+            #binding-cells = <2>;
+            tapping-term-ms = <200>;
+            bindings = <&enye>, <&kp>;
+            flavor = "tap-preferred";
+            quick-tap-ms = <200>;
+        };
+
         htl_gui: htl_gui {
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
@@ -451,7 +472,7 @@
  &magic LAYER_Magic 0            &none        &none         &none         &none   &none                                                                  &none         &none                  &none              &none               &none    &none
               &kp TAB            &kp Q        &kp W         &kp E         &kp R   &kp T                                                                  &kp Y         &kp U                  &kp I              &kp O               &kp P    &none
               &kp ESC  &htl_gui LGUI A  &htl LALT S  &htl LCTRL D  &htk LSHFT F   &kp G                                                                  &kp H  &htk RSHFT J           &htl RCTRL K        &htl RALT L  &htl_gui RGUI SEMI  &kp SQT
-            &kp GRAVE            &kp Z        &kp X         &kp C         &kp V   &kp B                                                                  &kp N         &kp M              &kp COMMA            &kp DOT            &kp FSLH    &none
+            &kp GRAVE            &kp Z        &kp X         &kp C         &kp V   &kp B                                                       &ht_enye 0 N         &kp M              &kp COMMA            &kp DOT            &kp FSLH    &none
                                            &mkp MB3      &mkp MB2      &mkp MB1                                                                                    &kp SPACE  &mo LAYER_Programming  &mo LAYER_Numbers
                                                                                          &kp RALT  &kp RET  &ht LAYER_NAV BSPC   &none   &none   &none
             >;
