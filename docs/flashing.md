@@ -136,14 +136,14 @@ guardado en cada una, así que si reseteas solo una, dejan de reconocerse.
 ### Mitad izquierda
 
 1. Apaga **las dos** mitades.
-2. Mantén `T3` + `C3R2` de la mitad izquierda.
+2. Mantén `T3` + `C3R2 (Ctrl + E)` de la mitad izquierda.
 3. Sin soltarlas, prende la mitad izquierda.
 4. Espera 5 segundos con las dos teclas apretadas.
 5. Apaga la mitad izquierda.
 
 ### Mitad derecha
 
-6. Con las dos mitades apagadas, mantén `T3` + `C3R2` de la mitad derecha.
+6. Con las dos mitades apagadas, mantén `T3` + `C3R2 (Alt + I)` de la mitad derecha.
 7. Sin soltarlas, prende la mitad derecha.
 8. Espera 5 segundos con las dos teclas apretadas.
 9. Apaga la mitad derecha.

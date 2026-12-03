@@ -60,7 +60,7 @@
   <rect class="key" x="628" y="262" width="44" height="24" rx="5"/>
   <text class="key-text" x="650" y="279">123</text>
   <text class="how" x="650" y="312">mantener 123</text>
-  <text class="how" x="650" y="328">pulgar der.</text>
+  <text class="how" x="650" y="328">pulgar izq.</text>
 
   <!-- Magic (bottom) -->
   <rect class="layer" x="380" y="440" width="200" height="90" rx="14"/>

@@ -24,8 +24,8 @@
 |---|---|---|
 | NAV | mantener `⌫` | pulgar izquierdo (`L_T3`) |
 | Programming | mantener `</>` | fila de abajo derecha (`R_C3R5`) |
-| Numbers | mantener `123` | pulgar derecho (`R_T3`) |
-| Magic | mantener la varita, o `</>` + `123` | meñique izquierdo, o mano derecha |
+| Numbers | mantener `123` | pulgar izquierdo (`L_T1`) |
+| Magic | mantener la varita, o `</>` + `123` | meñique izquierdo, o las dos manos |
 
 ## Capas
 
@@ -39,22 +39,12 @@
 
 ![Magic](../imgs_layers/Magic.svg)
 
-## Pendiente: ¿con qué mano van los números?
+## Activar con una mano, escribir con la otra
 
-Buena práctica: activar la capa con una mano y escribir con la otra. Hoy
-`123` se mantiene con el pulgar derecho y los números también están a la
-derecha. Hay dos opciones; ninguna está aplicada todavía.
+`123` se mantiene con el pulgar izquierdo (`L_T1`) y los números están en la
+mano derecha, igual que NAV: pulgar izquierdo y flechas a la derecha. Antes
+`123` estaba en el pulgar derecho, en la misma mano que los números; `R_T3`
+quedó libre. `⌥` sigue en `S` y `L` al mantenerlas.
 
-**Opción A: `123` en el pulgar izquierdo** (`L_T1`, que hoy es `⌥`; ya tienes
-`⌥` en `S` y `L`). Los números siguen a la derecha.
-
-![Opción A](img/numbers-option-a.svg)
-
-**Opción B: `123` queda en el pulgar derecho** y el teclado numérico pasa a la
-mano izquierda; las F y los modificadores, a la derecha.
-
-![Opción B](img/numbers-option-b.svg)
-
-`docs/img/` se dibuja a mano (`layer-map.svg`) o una sola vez (las opciones);
-no se regenera con `build.sh`. Si cambia cómo se llega a las capas, actualiza
-`layer-map.svg`.
+`docs/img/layer-map.svg` se dibuja a mano; no se regenera con `build.sh`. Si
+cambia cómo se llega a las capas, actualízalo.
