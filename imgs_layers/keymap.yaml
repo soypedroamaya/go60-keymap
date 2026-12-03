@@ -26,16 +26,16 @@ layers:
   - P
   - ''
   - ESC
-  - {t: A, h: LGUI}
-  - {t: S, h: LALT}
-  - {t: D, h: LCTRL}
+  - {t: A, h: ⌘}
+  - {t: S, h: ⌥}
+  - {t: D, h: ⌃}
   - {t: F, h: LSHFT}
   - G
   - H
   - {t: J, h: RSHFT}
-  - {t: K, h: RCTRL}
-  - {t: L, h: RALT}
-  - {t: ;, h: RGUI}
+  - {t: K, h: ⌃}
+  - {t: L, h: ⌥}
+  - {t: ;, h: ⌘}
   - ''''
   - '`'
   - Z

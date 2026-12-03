@@ -2,6 +2,13 @@
 parse_config:
   raw_binding_map:
     "&enye": "Ñ"
+    # Home row mods: macOS symbols for the held modifier.
+    "&htl_gui LGUI A": {t: A, h: "⌘"}
+    "&htl LALT S": {t: S, h: "⌥"}
+    "&htl LCTRL D": {t: D, h: "⌃"}
+    "&htl RCTRL K": {t: K, h: "⌃"}
+    "&htl RALT L": {t: L, h: "⌥"}
+    "&htl_gui RGUI SEMI": {t: ";", h: "⌘"}
     "&rgb_ug_status_macro": "Magic"
     "&mkp MB1": "Clic izq"
     "&mkp MB2": "Clic der"
