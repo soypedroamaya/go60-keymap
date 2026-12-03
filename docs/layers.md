@@ -8,7 +8,8 @@
   capa y, al soltar, vuelves a Base. No hay forma de quedarse "atrapado".
 - **Hyper y Meh:** mantener `V` manda Hyper `✦` (`⌃⌥⇧⌘`) y mantener `R`
   manda Meh `◆` (`⌃⌥⇧`). Son combinaciones que ninguna app usa; quedan para
-  Raycast y OmniWM (ver [shortcuts.md](shortcuts.md)).
+  Raycast y OmniWM. El mapa de atajos de la Mac vive en el repo `nix-config`:
+  `docs/system/atajos.md`.
 - **Las teclas de capa tienen fondo oscuro** en las imágenes de
   [imgs_layers/](../imgs_layers/).
 - **Desde cualquier capa** siguen funcionando `⌫` (NAV), `</>`, `123` y el
