@@ -87,12 +87,10 @@ layers:
     type: sym-tap accent
   - t: $$mouse_left$$
     type: sym-tap accent
-  - t: ␣
-    type: sym-tap accent
+  - t: ''
   - t: </>
     type: layer-key
-  - t: '123'
-    type: layer-key
+  - t: ''
   - t: ⌥
     type: sym-tap accent
   - t: ↩
@@ -100,9 +98,12 @@ layers:
   - t: ⌫
     h: ←↓↑→
     type: layer-key sym-tap accent
-  - t: ''
-  - t: ''
-  - t: ''
+  - t: '123'
+    type: layer-key
+  - t: ␣
+    type: sym-tap accent
+  - t: ␣
+    type: sym-tap accent
   Magic:
   - t: BT CLR
     type: held
@@ -325,15 +326,15 @@ layers:
     type: trans
   - t: ▽
     type: trans
+  - t: ▽
+    type: trans
+  - t: ▽
+    type: trans
+  - t: ▽
+    type: trans
+  - t: ▽
+    type: trans
   - type: held
-  - t: ▽
-    type: trans
-  - t: ▽
-    type: trans
-  - t: ▽
-    type: trans
-  - t: ▽
-    type: trans
   - t: ▽
     type: trans
   - t: ▽

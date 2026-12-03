@@ -473,8 +473,8 @@
               &kp TAB            &kp Q        &kp W         &kp E         &kp R   &kp T                                                                  &kp Y         &kp U                  &kp I              &kp O               &kp P    &none
               &kp ESC  &htl_gui LGUI A  &htl LALT S  &htl LCTRL D  &htk LSHFT F   &kp G                                                                  &kp H  &htk RSHFT J           &htl RCTRL K        &htl RALT L  &htl_gui RGUI SEMI  &kp SQT
             &kp GRAVE            &kp Z        &kp X         &kp C         &kp V   &kp B                                                       &ht_enye 0 N         &kp M              &kp COMMA            &kp DOT            &kp FSLH    &none
-                                           &mkp MB3      &mkp MB2      &mkp MB1                                                                                    &kp SPACE  &mo LAYER_Programming  &mo LAYER_Numbers
-                                                                                         &kp RALT  &kp RET  &ht LAYER_NAV BSPC   &none   &none   &none
+                                           &mkp MB3      &mkp MB2      &mkp MB1                                                                                        &none  &mo LAYER_Programming              &none
+                                                                                         &kp RALT  &kp RET  &ht LAYER_NAV BSPC   &mo LAYER_Numbers   &kp SPACE   &kp SPACE
             >;
         };
 

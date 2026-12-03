@@ -372,9 +372,8 @@ use.layer-key.accent.glyph { color: #93c5fd; }
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key sym-tap accent"/>
 <use href="#mouse_left" xlink:href="#mouse_left" x="-13" y="-13" height="26" width="26.0" class="key sym-tap accent tap glyph mouse_left"/>
 </g>
-<g transform="translate(728, 252)" class="key sym-tap accent keypos-51">
-<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key sym-tap accent"/>
-<text x="0" y="0" class="key sym-tap accent tap">␣</text>
+<g transform="translate(728, 252)" class="key keypos-51">
+<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 </g>
 <g transform="translate(784, 252)" class="key layer-key keypos-52">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key layer-key"/>
@@ -382,11 +381,8 @@ use.layer-key.accent.glyph { color: #93c5fd; }
 <text x="0" y="0" class="key layer-key tap layer-activator">&lt;/&gt;</text>
 </a>
 </g>
-<g transform="translate(840, 252)" class="key layer-key keypos-53">
-<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key layer-key"/>
-<a href="#Numbers">
-<text x="0" y="0" class="key layer-key tap layer-activator">123</text>
-</a>
+<g transform="translate(840, 252)" class="key keypos-53">
+<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 </g>
 <g transform="translate(312, 263) rotate(12.5)" class="key sym-tap accent keypos-54">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key sym-tap accent"/>
@@ -403,14 +399,19 @@ use.layer-key.accent.glyph { color: #93c5fd; }
 <text x="0" y="24" class="key layer-key sym-tap accent hold layer-activator">←↓↑→</text>
 </a>
 </g>
-<g transform="translate(552, 314) rotate(-37.0)" class="key keypos-57">
-<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
+<g transform="translate(552, 314) rotate(-37.0)" class="key layer-key keypos-57">
+<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key layer-key"/>
+<a href="#Numbers">
+<text x="0" y="0" class="key layer-key tap layer-activator">123</text>
+</a>
 </g>
-<g transform="translate(606, 282) rotate(-25.0)" class="key keypos-58">
-<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
+<g transform="translate(606, 282) rotate(-25.0)" class="key sym-tap accent keypos-58">
+<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key sym-tap accent"/>
+<text x="0" y="0" class="key sym-tap accent tap">␣</text>
 </g>
-<g transform="translate(666, 262) rotate(-12.5)" class="key keypos-59">
-<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
+<g transform="translate(666, 262) rotate(-12.5)" class="key sym-tap accent keypos-59">
+<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key sym-tap accent"/>
+<text x="0" y="0" class="key sym-tap accent tap">␣</text>
 </g>
 </g>
 </g>
@@ -1114,8 +1115,9 @@ use.layer-key.accent.glyph { color: #93c5fd; }
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans"/>
 <text x="0" y="0" class="key trans tap">▽</text>
 </g>
-<g transform="translate(840, 252)" class="key held keypos-53">
-<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key held"/>
+<g transform="translate(840, 252)" class="key trans keypos-53">
+<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans"/>
+<text x="0" y="0" class="key trans tap">▽</text>
 </g>
 <g transform="translate(312, 263) rotate(12.5)" class="key trans keypos-54">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans"/>
@@ -1129,9 +1131,8 @@ use.layer-key.accent.glyph { color: #93c5fd; }
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans"/>
 <text x="0" y="0" class="key trans tap">▽</text>
 </g>
-<g transform="translate(552, 314) rotate(-37.0)" class="key trans keypos-57">
-<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans"/>
-<text x="0" y="0" class="key trans tap">▽</text>
+<g transform="translate(552, 314) rotate(-37.0)" class="key held keypos-57">
+<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key held"/>
 </g>
 <g transform="translate(606, 282) rotate(-25.0)" class="key trans keypos-58">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans"/>
