@@ -13,6 +13,7 @@ keymap() { uvx --from "keymap-drawer==$KEYMAP_DRAWER_VERSION" keymap -c "$CONFIG
 rm -rf "$OUT"
 mkdir -p "$OUT"
 keymap parse -z "$ROOT/config/go60.keymap" > "$OUT/keymap.yaml"
+uvx --from "keymap-drawer==$KEYMAP_DRAWER_VERSION" python "$ROOT/scripts/base-symbols.py" "$OUT/keymap.yaml"
 
 layers=$(grep -E '^  [A-Za-z0-9_]+:$' "$OUT/keymap.yaml" | tr -d ' :')
 for layer in $layers; do

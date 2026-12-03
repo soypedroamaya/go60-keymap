@@ -1,7 +1,9 @@
-layout: {zmk_keyboard: go60}
+layout:
+  zmk_keyboard: go60
 layers:
   Base:
-  - {t: Magic, h: Magic}
+  - t: Magic
+    h: Magic
   - ''
   - ''
   - ''
@@ -13,7 +15,7 @@ layers:
   - ''
   - ''
   - ''
-  - TAB
+  - ⇥
   - Q
   - W
   - E
@@ -25,17 +27,25 @@ layers:
   - O
   - P
   - ''
-  - ESC
-  - {t: A, h: ⌘}
-  - {t: S, h: ⌥}
-  - {t: D, h: ⌃}
-  - {t: F, h: LSHFT}
+  - ⎋
+  - t: A
+    h: ⌘
+  - t: S
+    h: ⌥
+  - t: D
+    h: ⌃
+  - t: F
+    h: ⇧
   - G
   - H
-  - {t: J, h: RSHFT}
-  - {t: K, h: ⌃}
-  - {t: L, h: ⌥}
-  - {t: ;, h: ⌘}
+  - t: J
+    h: ⇧
+  - t: K
+    h: ⌃
+  - t: L
+    h: ⌥
+  - t: ;
+    h: ⌘
   - ''''
   - '`'
   - Z
@@ -43,7 +53,8 @@ layers:
   - C
   - V
   - B
-  - {t: N, h: Ñ}
+  - t: N
+    h: Ñ
   - M
   - ','
   - .
@@ -52,17 +63,19 @@ layers:
   - Clic medio
   - Clic der
   - Clic izq
-  - SPACE
+  - ␣
   - Programming
   - Numbers
-  - RALT
-  - RET
-  - {t: BSPC, h: NAV}
+  - ⌥
+  - ↩
+  - t: ⌫
+    h: NAV
   - ''
   - ''
   - ''
   Lower:
-  - {t: ▽, type: trans}
+  - t: ▽
+    type: trans
   - ''
   - ''
   - ''
@@ -74,7 +87,8 @@ layers:
   - KP SLASH
   - KP MULTIPLY
   - PRINTSCREEN
-  - {t: ▽, type: trans}
+  - t: ▽
+    type: trans
   - ''
   - ''
   - UP ARROW
@@ -86,7 +100,8 @@ layers:
   - KP 9
   - KP MINUS
   - SCROLLLOCK
-  - {t: ▽, type: trans}
+  - t: ▽
+    type: trans
   - ''
   - LEFT ARROW
   - DOWN ARROW
@@ -98,7 +113,8 @@ layers:
   - KP 6
   - KP PLUS
   - ''
-  - {t: ▽, type: trans}
+  - t: ▽
+    type: trans
   - APP
   - ''
   - F11
@@ -109,21 +125,29 @@ layers:
   - KP 2
   - KP 3
   - KP ENTER
-  - {t: ▽, type: trans}
+  - t: ▽
+    type: trans
   - INS
   - F11
   - F12
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - t: ▽
+    type: trans
+  - t: ▽
+    type: trans
+  - t: ▽
+    type: trans
+  - t: ▽
+    type: trans
+  - t: ▽
+    type: trans
+  - t: ▽
+    type: trans
   - KP 0
   - KP 0
   - KP DOT
   Magic:
-  - {t: BT CLR, type: held}
+  - t: BT CLR
+    type: held
   - BRI DN
   - BRI UP
   - PREV
@@ -170,7 +194,8 @@ layers:
   - ''
   - ''
   - ''
-  - {t: Base, h: toggle}
+  - t: Base
+    h: toggle
   - USB
   - ''
   - ''
@@ -232,11 +257,14 @@ layers:
   - Sft+1
   - \
   - ''
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - t: ▽
+    type: trans
+  - t: ▽
+    type: trans
+  - t: ▽
+    type: trans
   - LGUI
-  - {type: held}
+  - type: held
   - LALT
   - RALT
   - RET
@@ -299,73 +327,110 @@ layers:
   - SPACE
   - LALT
   - LGUI
-  - {t: Base, h: toggle}
+  - t: Base
+    h: toggle
   - ''
   - ''
   - ''
   - ''
   - ''
   Numbers:
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - t: ▽
+    type: trans
+  - t: ▽
+    type: trans
+  - t: ▽
+    type: trans
+  - t: ▽
+    type: trans
+  - t: ▽
+    type: trans
+  - t: ▽
+    type: trans
+  - t: ▽
+    type: trans
+  - t: ▽
+    type: trans
+  - t: ▽
+    type: trans
+  - t: ▽
+    type: trans
+  - t: ▽
+    type: trans
+  - t: ▽
+    type: trans
+  - t: ▽
+    type: trans
+  - t: ▽
+    type: trans
+  - t: ▽
+    type: trans
   - F7
   - F8
   - F9
-  - {t: ▽, type: trans}
+  - t: ▽
+    type: trans
   - '7'
   - '8'
   - '9'
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - t: ▽
+    type: trans
+  - t: ▽
+    type: trans
+  - t: ▽
+    type: trans
   - LSHFT
   - LALT
   - F4
   - F5
   - F6
-  - {t: ▽, type: trans}
+  - t: ▽
+    type: trans
   - '4'
   - '5'
   - '6'
   - '0'
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - t: ▽
+    type: trans
+  - t: ▽
+    type: trans
   - LGUI
   - LCTRL
   - F1
   - F2
   - F3
-  - {t: ▽, type: trans}
+  - t: ▽
+    type: trans
   - '1'
   - '2'
   - '3'
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {type: held}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - t: ▽
+    type: trans
+  - t: ▽
+    type: trans
+  - t: ▽
+    type: trans
+  - t: ▽
+    type: trans
+  - t: ▽
+    type: trans
+  - t: ▽
+    type: trans
+  - t: ▽
+    type: trans
+  - type: held
+  - t: ▽
+    type: trans
+  - t: ▽
+    type: trans
+  - t: ▽
+    type: trans
+  - t: ▽
+    type: trans
+  - t: ▽
+    type: trans
+  - t: ▽
+    type: trans
   NAV:
   - ''
   - ''
@@ -415,15 +480,19 @@ layers:
   - PG UP
   - END
   - ''
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - t: ▽
+    type: trans
+  - t: ▽
+    type: trans
+  - t: ▽
+    type: trans
   - ''
   - ''
   - ''
   - ''
   - RET
-  - {t: BSPC, type: held}
+  - t: BSPC
+    type: held
   - ''
   - ''
   - ''
