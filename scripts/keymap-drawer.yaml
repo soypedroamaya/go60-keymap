@@ -1,0 +1,21 @@
+# keymap-drawer settings for the layer images (scripts/draw-layers.sh).
+parse_config:
+  raw_binding_map:
+    "&enye": "Ñ"
+    "&rgb_ug_status_macro": "Magic"
+    "&mkp MB1": "Clic izq"
+    "&mkp MB2": "Clic der"
+    "&mkp MB3": "Clic medio"
+    "&bootloader": "Boot"
+    "&sys_reset": "Reset"
+    "&bt_0": "BT 0"
+    "&bt_1": "BT 1"
+    "&bt_2": "BT 2"
+    "&bt_3": "BT 3"
+    "&out OUT_USB": "USB"
+    "&screenshot_osx": "Captura"
+    "&zoom_in": "Zoom +"
+    "&zoom_out": "Zoom -"
+  trans_legend:
+    t: "▽"
+    type: trans

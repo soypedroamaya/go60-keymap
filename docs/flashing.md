@@ -45,7 +45,7 @@ versión distinta, dejan de comunicarse.
 
 1. Apaga la mitad derecha con su interruptor.
 2. Conecta el cable USB de la Mac a la mitad derecha.
-3. Mantén apretadas `T3` + `C3R3` de la mitad derecha.
+3. Mantén apretadas `T3` + `C3R3` de la mitad derecha. (alt + k)
 4. Sin soltarlas, prende la mitad derecha.
 5. Comprueba que esté en modo bootloader: el LED rojo junto al interruptor
    late despacio y en el Finder aparece la unidad `GO60RHBOOT`.
@@ -59,7 +59,7 @@ versión distinta, dejan de comunicarse.
 
 7. Pasa el cable a la mitad izquierda.
 8. Apágala, mantén `T3` + `C3R3` de la mitad izquierda y préndela sin
-   soltarlas.
+   soltarlas. (crtl + d)
 9. Comprueba que el LED rojo lata despacio y que aparezca `GO60LHBOOT`.
 10. Copia `go60.uf2` en `GO60LHBOOT`. La unidad desaparece sola.
 
@@ -78,6 +78,45 @@ entrar al bootloader sin apagar nada:
 
 `Magic` es la tecla de arriba a la izquierda. Si el atajo no responde, usa el
 método del interruptor, que funciona siempre.
+
+## ¿Hace falta cargar las dos mitades?
+
+No siempre. La mitad izquierda es el "cerebro" (la *central*, en términos de
+ZMK): ahí corren el keymap, las capas, los hold-tap, las macros y el
+procesamiento de **los dos** touchpads (sensibilidad, scroll, inversiones). La
+mitad derecha solo le manda a la izquierda qué tecla se apretó y cómo se
+mueve su touchpad.
+
+**Basta con cargar la izquierda** cuando, desde la última vez que cargaste las
+dos mitades, el único archivo que cambió es `config/go60.keymap`. Eso cubre
+capas, teclas, macros, hold-tap y los `input-processors` de los touchpads.
+
+**Carga las dos** si cambió cualquiera de estas cosas:
+
+- La versión de ZMK (`v26.09` en `build.sh` y en
+  `.github/workflows/build.yml`). Es el "firmware update" del que habla
+  MoErgo. Después, haz también el reset de fábrica de las dos mitades.
+- `config/go60.conf` (las "advanced configuration" del Layout Editor).
+- `config/default.nix`, el `Dockerfile` o cualquier cosa que no sea el keymap.
+
+Para estar seguro, mira qué archivos cambiaron desde el commit que cargaste en
+las dos mitades:
+
+```bash
+git diff --name-only <commit-cargado-en-ambas> HEAD
+```
+
+Si la única línea es `config/go60.keymap` (y, si quieres, `imgs_layers/`,
+`docs/` o `README.md`, que no van al teclado), alcanza con la izquierda. Si
+aparece cualquier otro archivo, carga las dos.
+
+Para cargar solo la izquierda, con el teclado funcionando: conecta el cable a
+la izquierda, `Magic + Tab`, copia `go60.uf2` en `GO60LHBOOT` y listo. Si la
+derecha deja de escribir después, carga también la derecha.
+
+Fuentes: [Split Keyboards](https://zmk.dev/docs/features/split-keyboards)
+y [Pointing Devices](https://zmk.dev/docs/hardware-integration/pointing) en
+la documentación de ZMK.
 
 ## 2. Reset de fábrica de las dos mitades
 
@@ -135,7 +174,8 @@ Por cable no hace falta emparejar: si no escribe, elige la salida USB con
 
 ## Resumen del orden completo
 
-1. Cargar `go60.uf2` en la derecha.
+1. Cargar `go60.uf2` en la derecha (sáltatelo si solo cambió el keymap; ver
+   "¿Hace falta cargar las dos mitades?").
 2. Cargar `go60.uf2` en la izquierda.
 3. Si cambió la versión de ZMK (o algo falla): reset de fábrica de la
    izquierda, después de la derecha, y volver a emparejar las dos mitades.
