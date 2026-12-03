@@ -3,7 +3,8 @@ layout:
 layers:
   Base:
   - t: $$magic_wand$$
-    type: sym-tap neon
+    h: Magic
+    type: sym-tap accent
   - t: ''
   - t: ''
   - t: ''
@@ -16,7 +17,7 @@ layers:
   - t: ''
   - t: ''
   - t: ⇥
-    type: sym-tap neon
+    type: sym-tap accent
   - t: Q
   - t: W
   - t: E
@@ -29,33 +30,41 @@ layers:
   - t: P
   - t: ''
   - t: ⎋
-    type: sym-tap neon
-  - t: A
-    h: ⌘
-    type: sym-hold neon
-  - t: S
-    h: ⌥
-    type: sym-hold neon
-  - t: D
-    h: ⌃
-    type: sym-hold neon
-  - t: F
-    h: ⇧
-    type: sym-hold neon
+    type: sym-tap accent
+  - t: 'A
+
+      ⌘'
+    type: hrm accent
+  - t: 'S
+
+      ⌥'
+    type: hrm accent
+  - t: 'D
+
+      ⌃'
+    type: hrm accent
+  - t: 'F
+
+      ⇧'
+    type: hrm accent
   - t: G
   - t: H
-  - t: J
-    h: ⇧
-    type: sym-hold neon
-  - t: K
-    h: ⌃
-    type: sym-hold neon
-  - t: L
-    h: ⌥
-    type: sym-hold neon
-  - t: ;
-    h: ⌘
-    type: sym-hold neon
+  - t: 'J
+
+      ⇧'
+    type: hrm accent
+  - t: 'K
+
+      ⌃'
+    type: hrm accent
+  - t: 'L
+
+      ⌥'
+    type: hrm accent
+  - t: ';
+
+      ⌘'
+    type: hrm accent
   - t: ''''
   - t: '`'
   - t: Z
@@ -63,30 +72,32 @@ layers:
   - t: C
   - t: V
   - t: B
-  - t: N
-    h: Ñ
+  - t: 'N
+
+      Ñ'
+    type: hrm accent
   - t: M
   - t: ','
   - t: .
   - t: /
   - t: ''
   - t: $$mouse_middle$$
-    type: sym-tap neon
+    type: sym-tap accent
   - t: $$mouse_right$$
-    type: sym-tap neon
+    type: sym-tap accent
   - t: $$mouse_left$$
-    type: sym-tap neon
+    type: sym-tap accent
   - t: ␣
-    type: sym-tap neon
-  - t: Programming
-  - t: Numbers
+    type: sym-tap accent
+  - t: </>
+  - t: '123'
   - t: ⌥
-    type: sym-tap neon
+    type: sym-tap accent
   - t: ↩
-    type: sym-tap neon
+    type: sym-tap accent
   - t: ⌫
-    h: NAV
-    type: sym-tap neon
+    h: ←↓↑→
+    type: sym-tap accent
   - t: ''
   - t: ''
   - t: ''
@@ -164,6 +175,7 @@ layers:
   - t: KP DOT
   Magic:
   - t: BT CLR
+    type: held
   - t: BRI DN
   - t: BRI UP
   - t: PREV
@@ -289,7 +301,7 @@ layers:
     type: sym-tap
   - t: ↩
     type: sym-tap
-  - t: Numbers
+  - t: '123'
   - t: ''
   - t: Sft+,
   - t: Sft+.

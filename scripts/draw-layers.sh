@@ -20,5 +20,6 @@ for layer in $layers; do
   keymap draw -j "$ROOT/config/info.json" "$OUT/keymap.yaml" -s "$layer" > "$OUT/$layer.svg"
 done
 keymap draw -j "$ROOT/config/info.json" "$OUT/keymap.yaml" > "$OUT/all-layers.svg"
+uvx --from "keymap-drawer==$KEYMAP_DRAWER_VERSION" python "$ROOT/scripts/link-layer-legends.py" "$CONFIG" "$OUT"/*.svg
 
 echo "Layer images written to $OUT: $(echo $layers | tr '\n' ' ')"
