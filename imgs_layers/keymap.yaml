@@ -104,70 +104,6 @@ layers:
     type: sym-tap accent
   - t: ␣
     type: sym-tap accent
-  Magic:
-  - t: BT CLR
-    type: held
-  - t: BRI DN
-  - t: BRI UP
-  - t: PREV
-  - t: NEXT
-  - t: PP
-  - t: MUTE
-  - t: VOL DN
-  - t: VOL UP
-  - t: ''
-  - t: ''
-  - t: BT CLR ALL
-  - t: Boot
-  - t: RGB SPI
-  - t: RGB SAI
-  - t: RGB HUI
-  - t: RGB BRI
-  - t: RGB TOG
-  - t: ''
-  - t: ''
-  - t: ''
-  - t: ''
-  - t: ''
-  - t: Boot
-  - t: Reset
-  - t: RGB SPD
-  - t: RGB SAD
-  - t: RGB HUD
-  - t: RGB BRD
-  - t: RGB EFF
-  - t: ''
-  - t: ''
-  - t: ''
-  - t: ''
-  - t: ''
-  - t: Reset
-  - t: ''
-  - t: ''
-  - t: BT 0
-  - t: BT 1
-  - t: BT 2
-  - t: BT 3
-  - t: ''
-  - t: ''
-  - t: ''
-  - t: ''
-  - t: ''
-  - t: Base
-    h: toggle
-    type: layer-key
-  - t: USB
-  - t: ''
-  - t: ''
-  - t: BT 0
-  - t: BT 1
-  - t: BT 3
-  - t: ''
-  - t: ''
-  - t: ''
-  - t: ''
-  - t: ''
-  - t: ''
   Programming:
   - t: ''
   - t: ''
@@ -233,9 +169,10 @@ layers:
     type: sym-tap
   - t: ↩
     type: sym-tap
-  - t: '123'
-    type: layer-key
-  - t: ''
+  - t: ▽
+    type: trans
+  - t: ▽
+    type: trans
   - t: Sft+,
   - t: Sft+.
   Numbers:
@@ -398,14 +335,85 @@ layers:
     type: trans
   - t: ▽
     type: trans
-  - t: ''
-  - t: ''
-  - t: ''
-  - t: ''
+  - t: ▽
+    type: trans
+  - t: ▽
+    type: trans
+  - t: ▽
+    type: trans
+  - t: ▽
+    type: trans
   - t: ↩
     type: sym-tap
   - t: ⌫
     type: held sym-tap
+  - t: ▽
+    type: trans
+  - t: ▽
+    type: trans
+  - t: ▽
+    type: trans
+  Magic:
+  - t: BT CLR
+    type: held
+  - t: BRI DN
+  - t: BRI UP
+  - t: PREV
+  - t: NEXT
+  - t: PP
+  - t: MUTE
+  - t: VOL DN
+  - t: VOL UP
+  - t: ''
+  - t: ''
+  - t: BT CLR ALL
+  - t: Boot
+  - t: RGB SPI
+  - t: RGB SAI
+  - t: RGB HUI
+  - t: RGB BRI
+  - t: RGB TOG
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: Boot
+  - t: Reset
+  - t: RGB SPD
+  - t: RGB SAD
+  - t: RGB HUD
+  - t: RGB BRD
+  - t: RGB EFF
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: Reset
+  - t: ''
+  - t: ''
+  - t: BT 0
+  - t: BT 1
+  - t: BT 2
+  - t: BT 3
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: Base
+    h: toggle
+    type: layer-key
+  - t: USB
+  - t: ''
+  - t: ''
+  - t: BT 0
+  - t: BT 1
+  - t: BT 3
+  - t: ''
+  - t: ''
+  - t: ''
   - t: ''
   - t: ''
   - t: ''

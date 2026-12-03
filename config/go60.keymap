@@ -156,15 +156,23 @@
 
 /* Automatically generated layer name defines */
 #define LAYER_Base 0
-#define LAYER_Magic 1
-#define LAYER_Programming 2
-#define LAYER_Numbers 3
-#define LAYER_NAV 4
+#define LAYER_Programming 1
+#define LAYER_Numbers 2
+#define LAYER_NAV 3
+/* Last: it must stay above Programming and Numbers for the tri-layer. */
+#define LAYER_Magic 4
 
-/* To deal with the situation where there is no Lower layer, to keep &lower happy */
-#ifndef LAYER_Lower
-#define LAYER_Lower 0
-#endif
+/* Tri-layer: holding </> (Programming) and 123 (Numbers) opens Magic. */
+/ {
+    conditional_layers {
+        compatible = "zmk,conditional-layers";
+        programming_numbers_magic {
+            if-layers = <LAYER_Programming LAYER_Numbers>;
+            then-layer = <LAYER_Magic>;
+        };
+    };
+};
+
 
 /* Generated input processors */
 / {
@@ -194,11 +202,6 @@
 };
 
 /* System behavior and macros */
-/ {
-    behaviors {
-        ZMK_TD_LAYER(lower, LAYER_Lower)
-    };
-};
 
 / {
     macros {
@@ -478,25 +481,14 @@
             >;
         };
 
-        layer_Magic {
-            bindings = <
-  &bt BT_CLR     &kp C_BRI_DN     &kp C_BRI_UP       &kp C_PREV       &kp C_NEXT         &kp C_PP                                                  &kp C_MUTE  &kp C_VOL_DN  &kp C_VOL_UP   &none   &none  &bt BT_CLR_ALL
- &bootloader  &rgb_ug RGB_SPI  &rgb_ug RGB_SAI  &rgb_ug RGB_HUI  &rgb_ug RGB_BRI  &rgb_ug RGB_TOG                                                       &none         &none         &none   &none   &none     &bootloader
-  &sys_reset  &rgb_ug RGB_SPD  &rgb_ug RGB_SAD  &rgb_ug RGB_HUD  &rgb_ug RGB_BRD  &rgb_ug RGB_EFF                                                       &none         &none         &none   &none   &none      &sys_reset
-       &none            &none            &bt_0            &bt_1            &bt_2            &bt_3                                                       &none         &none         &none   &none   &none  &to LAYER_Base
-                                  &out OUT_USB            &none            &none                                                                                      &bt_0         &bt_1   &bt_3
-                                                                                                    &none   &none   &none   &none   &none   &none
-            >;
-        };
-
         layer_Programming {
             bindings = <
   &none      &none       &none       &none         &none   &none                                                                                 &none         &none         &none       &none     &none   &none
   &none      &none   &kp GRAVE       &none    &kp LS(N4)   &none                                                                            &kp LS(N6)    &kp LS(N9)    &kp LS(N0)   &kp MINUS     &none   &none
   &none  &kp LSHFT  &kp LS(N2)  &kp LS(N3)    &kp LS(N5)   &none                                                                            &kp LS(N7)  &kp LS(LBKT)  &kp LS(RBKT)   &kp EQUAL   &kp SQT   &none
   &none  &kp GRAVE       &none       &none  &kp LS(FSLH)   &none                                                                            &kp LS(N8)      &kp LBKT      &kp RBKT  &kp LS(N1)  &kp BSLH   &none
-                        &trans      &trans        &trans                                                                                                    &kp LGUI         &none    &kp LALT
-                                                                  &kp RALT  &kp RET  &mo LAYER_Numbers   &none  &kp LS(COMMA)  &kp LS(DOT)
+                        &trans      &trans        &trans                                                                                                    &kp LGUI        &trans    &kp LALT
+                                                                  &kp RALT  &kp RET             &trans  &trans  &kp LS(COMMA)  &kp LS(DOT)
             >;
         };
 
@@ -517,8 +509,19 @@
   &none     &none     &none      &none      &none   &none                                                        &none     &none      &none      &none     &none   &none
   &none  &kp LGUI  &kp LALT  &kp LCTRL  &kp LSHFT   &none                                                     &kp LEFT  &kp DOWN     &kp UP  &kp RIGHT  &kp CAPS   &none
   &none     &none     &none      &none      &none   &none                                                      &kp INS  &kp HOME  &kp PG_DN  &kp PG_UP   &kp END   &none
-                     &trans     &trans     &trans                                                                          &none      &none      &none
-                                                            &none  &kp RET  &kp BSPC   &none   &none   &none
+                     &trans     &trans     &trans                                                                         &trans     &trans     &trans
+                                                           &trans  &kp RET  &kp BSPC  &trans  &trans  &trans
+            >;
+        };
+
+        layer_Magic {
+            bindings = <
+  &bt BT_CLR     &kp C_BRI_DN     &kp C_BRI_UP       &kp C_PREV       &kp C_NEXT         &kp C_PP                                                  &kp C_MUTE  &kp C_VOL_DN  &kp C_VOL_UP   &none   &none  &bt BT_CLR_ALL
+ &bootloader  &rgb_ug RGB_SPI  &rgb_ug RGB_SAI  &rgb_ug RGB_HUI  &rgb_ug RGB_BRI  &rgb_ug RGB_TOG                                                       &none         &none         &none   &none   &none     &bootloader
+  &sys_reset  &rgb_ug RGB_SPD  &rgb_ug RGB_SAD  &rgb_ug RGB_HUD  &rgb_ug RGB_BRD  &rgb_ug RGB_EFF                                                       &none         &none         &none   &none   &none      &sys_reset
+       &none            &none            &bt_0            &bt_1            &bt_2            &bt_3                                                       &none         &none         &none   &none   &none  &to LAYER_Base
+                                  &out OUT_USB            &none            &none                                                                                      &bt_0         &bt_1   &bt_3
+                                                                                                    &none   &none   &none   &none   &none   &none
             >;
         };
 
