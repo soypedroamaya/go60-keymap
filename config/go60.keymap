@@ -185,12 +185,14 @@
 
 /* Input Listeners */
 &cirque_rh_listener {
-    input-processors = <&zip_xy_scaler 5 2>;
+    /* Pointer speed 13/4 = 3.25: +30% over the previous 5/2. */
+    input-processors = <&zip_xy_scaler 13 4>;
 };
 
 &cirque_lh_listener {
+    /* Scroll speed 21/20 = 1.05: -30% from the previous 3/2. */
     /* Y invert after the scroll mapper: finger down scrolls content down (macOS natural scrolling is off). */
-    input-processors = <&zip_xy_scaler 3 2>, <&zip_xy_to_scroll_mapper>, <&zip_scroll_transform INPUT_TRANSFORM_Y_INVERT>, <&zip_click_to_right_click_mapper>;
+    input-processors = <&zip_xy_scaler 21 20>, <&zip_xy_to_scroll_mapper>, <&zip_scroll_transform INPUT_TRANSFORM_Y_INVERT>, <&zip_click_to_right_click_mapper>;
 };
 
 /* System behavior and macros */
