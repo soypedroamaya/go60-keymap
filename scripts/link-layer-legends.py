@@ -3,7 +3,8 @@
 keymap-drawer only links a key to a layer when the key legend equals the
 layer name, so keys renamed through layer_legend_map (for example
 Programming -> "</>") lose their link and layer-activator style. This
-wraps those legends back in <a href="#Layer">.
+wraps those legends back in <a href="#Layer">. Run it only on SVGs that
+contain the target layers (all-layers.svg); it fails if a legend is not found.
 Usage: python link-layer-legends.py <keymap-drawer.yaml> <file.svg>...
 """
 import html
@@ -18,11 +19,13 @@ def link(svg, legends):
         pattern = re.compile(
             r'(<text [^>]*class="key[^"]* (?:tap|hold))(">)' + re.escape(html.escape(legend, quote=False)) + r"</text>"
         )
-        svg = pattern.sub(
+        svg, count = pattern.subn(
             lambda m: f'<a href="#{layer}">\n{m.group(1)} layer-activator{m.group(2)}'
             f"{html.escape(legend, quote=False)}</text>\n</a>",
             svg,
         )
+        if count == 0:
+            sys.exit(f"link-layer-legends: legend {legend!r} for layer {layer} not found")
     return svg
 
 

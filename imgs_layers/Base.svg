@@ -371,15 +371,11 @@ text.hrm.tap { font-size: 18px; transform: translateY(3px); }
 </g>
 <g transform="translate(784, 252)" class="key keypos-52">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<a href="#Programming">
-<text x="0" y="0" class="key tap layer-activator">&lt;/&gt;</text>
-</a>
+<text x="0" y="0" class="key tap">&lt;/&gt;</text>
 </g>
 <g transform="translate(840, 252)" class="key keypos-53">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<a href="#Numbers">
-<text x="0" y="0" class="key tap layer-activator">123</text>
-</a>
+<text x="0" y="0" class="key tap">123</text>
 </g>
 <g transform="translate(312, 263) rotate(12.5)" class="key sym-tap accent keypos-54">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key sym-tap accent"/>
@@ -392,9 +388,7 @@ text.hrm.tap { font-size: 18px; transform: translateY(3px); }
 <g transform="translate(426, 316) rotate(37.0)" class="key sym-tap accent keypos-56">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key sym-tap accent"/>
 <text x="0" y="0" class="key sym-tap accent tap">⌫</text>
-<a href="#NAV">
-<text x="0" y="24" class="key sym-tap accent hold layer-activator">←↓↑→</text>
-</a>
+<text x="0" y="24" class="key sym-tap accent hold">←↓↑→</text>
 </g>
 <g transform="translate(552, 314) rotate(-37.0)" class="key keypos-57">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
