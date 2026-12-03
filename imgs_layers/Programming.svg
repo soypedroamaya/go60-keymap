@@ -12,6 +12,15 @@
 <svg id="mouse_right">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"> <path d="M14.33 2.4A7 7 0 0 1 19 9H14.33Z" style="fill:currentColor;stroke:none"/> <path d="M5 9V15A7 7 0 0 0 19 15V9A7 7 0 0 0 5 9ZM5 9H19M9.67 2.4V9M14.33 2.4V9" style="fill:none;stroke:currentColor;stroke-width:1.2;stroke-linejoin:round"/> </svg>
 </svg>
+<svg id="vol_down">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"> <polygon points="2,9 6,9 11,5 11,19 6,15 2,15" fill="currentColor"/> <line x1="15" y1="12" x2="21" y2="12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/> </svg>
+</svg>
+<svg id="vol_mute">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"> <polygon points="2,9 6,9 11,5 11,19 6,15 2,15" fill="currentColor"/> <line x1="15" y1="9" x2="21" y2="15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><line x1="21" y1="9" x2="15" y2="15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/> </svg>
+</svg>
+<svg id="vol_up">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"> <polygon points="2,9 6,9 11,5 11,19 6,15 2,15" fill="currentColor"/> <line x1="15" y1="12" x2="21" y2="12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><line x1="18" y1="9" x2="18" y2="15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/> </svg>
+</svg>
 </defs>/* end glyphs */
 <style>/* inherit to force styles through use tags */
 svg path {
@@ -157,6 +166,16 @@ text.layer-key.tap, text.layer-key.hold { fill: #f9fafb; }
 text.layer-key.accent.sym-tap.tap, text.layer-key.accent.sym-hold.hold { fill: #93c5fd; }
 use.layer-key.glyph { color: #f9fafb; }
 use.layer-key.accent.glyph { color: #93c5fd; }
+/* Other layers: symbol big on top (dark blue), original label small below. */
+text.sym-label.tap {
+    fill: #1e3a8a;
+    font-family: -apple-system, "SF Pro Text", "Helvetica Neue", sans-serif;
+    font-weight: 300;
+    font-size: 19px;
+    transform: translateY(-3px);
+}
+text.sym-label.hold { fill: #57606a; font-size: 9px; }
+use.sym-label.glyph { color: #1e3a8a; transform: translateY(-3px); }
 </style>
 <g transform="translate(30, 0)" class="layer-Programming">
 <text x="0" y="28" class="label" id="Programming">Programming:</text>
@@ -210,24 +229,28 @@ use.layer-key.accent.glyph { color: #93c5fd; }
 <g transform="translate(196, 84)" class="key keypos-15">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 </g>
-<g transform="translate(252, 84)" class="key keypos-16">
-<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">Sft+4</text>
+<g transform="translate(252, 84)" class="key sym-label keypos-16">
+<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key sym-label"/>
+<text x="0" y="0" class="key sym-label tap">$</text>
+<text x="0" y="24" class="key sym-label hold">⇧4</text>
 </g>
 <g transform="translate(308, 84)" class="key keypos-17">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 </g>
-<g transform="translate(672, 84)" class="key keypos-18">
-<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">Sft+6</text>
+<g transform="translate(672, 84)" class="key sym-label keypos-18">
+<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key sym-label"/>
+<text x="0" y="0" class="key sym-label tap">^</text>
+<text x="0" y="24" class="key sym-label hold">⇧6</text>
 </g>
-<g transform="translate(728, 84)" class="key keypos-19">
-<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">Sft+9</text>
+<g transform="translate(728, 84)" class="key sym-label keypos-19">
+<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key sym-label"/>
+<text x="0" y="0" class="key sym-label tap">(</text>
+<text x="0" y="24" class="key sym-label hold">⇧9</text>
 </g>
-<g transform="translate(784, 84)" class="key keypos-20">
-<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">Sft+0</text>
+<g transform="translate(784, 84)" class="key sym-label keypos-20">
+<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key sym-label"/>
+<text x="0" y="0" class="key sym-label tap">)</text>
+<text x="0" y="24" class="key sym-label hold">⇧0</text>
 </g>
 <g transform="translate(840, 84)" class="key keypos-21">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -246,32 +269,38 @@ use.layer-key.accent.glyph { color: #93c5fd; }
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key sym-tap"/>
 <text x="0" y="0" class="key sym-tap tap">⇧</text>
 </g>
-<g transform="translate(140, 140)" class="key keypos-26">
-<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">Sft+2</text>
+<g transform="translate(140, 140)" class="key sym-label keypos-26">
+<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key sym-label"/>
+<text x="0" y="0" class="key sym-label tap">@</text>
+<text x="0" y="24" class="key sym-label hold">⇧2</text>
 </g>
-<g transform="translate(196, 140)" class="key keypos-27">
-<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">Sft+3</text>
+<g transform="translate(196, 140)" class="key sym-label keypos-27">
+<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key sym-label"/>
+<text x="0" y="0" class="key sym-label tap">#</text>
+<text x="0" y="24" class="key sym-label hold">⇧3</text>
 </g>
-<g transform="translate(252, 140)" class="key keypos-28">
-<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">Sft+5</text>
+<g transform="translate(252, 140)" class="key sym-label keypos-28">
+<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key sym-label"/>
+<text x="0" y="0" class="key sym-label tap">%</text>
+<text x="0" y="24" class="key sym-label hold">⇧5</text>
 </g>
 <g transform="translate(308, 140)" class="key keypos-29">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 </g>
-<g transform="translate(672, 140)" class="key keypos-30">
-<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">Sft+7</text>
+<g transform="translate(672, 140)" class="key sym-label keypos-30">
+<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key sym-label"/>
+<text x="0" y="0" class="key sym-label tap">&amp;</text>
+<text x="0" y="24" class="key sym-label hold">⇧7</text>
 </g>
-<g transform="translate(728, 140)" class="key keypos-31">
-<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">Sft+[</text>
+<g transform="translate(728, 140)" class="key sym-label keypos-31">
+<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key sym-label"/>
+<text x="0" y="0" class="key sym-label tap">{</text>
+<text x="0" y="24" class="key sym-label hold">⇧[</text>
 </g>
-<g transform="translate(784, 140)" class="key keypos-32">
-<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">Sft+]</text>
+<g transform="translate(784, 140)" class="key sym-label keypos-32">
+<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key sym-label"/>
+<text x="0" y="0" class="key sym-label tap">}</text>
+<text x="0" y="24" class="key sym-label hold">⇧]</text>
 </g>
 <g transform="translate(840, 140)" class="key keypos-33">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -297,16 +326,18 @@ use.layer-key.accent.glyph { color: #93c5fd; }
 <g transform="translate(196, 196)" class="key keypos-39">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 </g>
-<g transform="translate(252, 196)" class="key keypos-40">
-<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">Sft+/</text>
+<g transform="translate(252, 196)" class="key sym-label keypos-40">
+<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key sym-label"/>
+<text x="0" y="0" class="key sym-label tap">?</text>
+<text x="0" y="24" class="key sym-label hold">⇧/</text>
 </g>
 <g transform="translate(308, 196)" class="key keypos-41">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 </g>
-<g transform="translate(672, 196)" class="key keypos-42">
-<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">Sft+8</text>
+<g transform="translate(672, 196)" class="key sym-label keypos-42">
+<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key sym-label"/>
+<text x="0" y="0" class="key sym-label tap">*</text>
+<text x="0" y="24" class="key sym-label hold">⇧8</text>
 </g>
 <g transform="translate(728, 196)" class="key keypos-43">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -316,9 +347,10 @@ use.layer-key.accent.glyph { color: #93c5fd; }
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">]</text>
 </g>
-<g transform="translate(840, 196)" class="key keypos-45">
-<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">Sft+1</text>
+<g transform="translate(840, 196)" class="key sym-label keypos-45">
+<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key sym-label"/>
+<text x="0" y="0" class="key sym-label tap">!</text>
+<text x="0" y="24" class="key sym-label hold">⇧1</text>
 </g>
 <g transform="translate(896, 224)" class="key keypos-46">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -366,13 +398,15 @@ use.layer-key.accent.glyph { color: #93c5fd; }
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans"/>
 <text x="0" y="0" class="key trans tap">▽</text>
 </g>
-<g transform="translate(606, 282) rotate(-25.0)" class="key keypos-58">
-<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">Sft+,</text>
+<g transform="translate(606, 282) rotate(-25.0)" class="key sym-label keypos-58">
+<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key sym-label"/>
+<text x="0" y="0" class="key sym-label tap">&lt;</text>
+<text x="0" y="24" class="key sym-label hold">⇧,</text>
 </g>
-<g transform="translate(666, 262) rotate(-12.5)" class="key keypos-59">
-<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">Sft+.</text>
+<g transform="translate(666, 262) rotate(-12.5)" class="key sym-label keypos-59">
+<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key sym-label"/>
+<text x="0" y="0" class="key sym-label tap">&gt;</text>
+<text x="0" y="24" class="key sym-label hold">⇧.</text>
 </g>
 </g>
 </g>

@@ -12,6 +12,15 @@
 <svg id="mouse_right">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"> <path d="M14.33 2.4A7 7 0 0 1 19 9H14.33Z" style="fill:currentColor;stroke:none"/> <path d="M5 9V15A7 7 0 0 0 19 15V9A7 7 0 0 0 5 9ZM5 9H19M9.67 2.4V9M14.33 2.4V9" style="fill:none;stroke:currentColor;stroke-width:1.2;stroke-linejoin:round"/> </svg>
 </svg>
+<svg id="vol_down">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"> <polygon points="2,9 6,9 11,5 11,19 6,15 2,15" fill="currentColor"/> <line x1="15" y1="12" x2="21" y2="12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/> </svg>
+</svg>
+<svg id="vol_mute">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"> <polygon points="2,9 6,9 11,5 11,19 6,15 2,15" fill="currentColor"/> <line x1="15" y1="9" x2="21" y2="15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><line x1="21" y1="9" x2="15" y2="15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/> </svg>
+</svg>
+<svg id="vol_up">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"> <polygon points="2,9 6,9 11,5 11,19 6,15 2,15" fill="currentColor"/> <line x1="15" y1="12" x2="21" y2="12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><line x1="18" y1="9" x2="18" y2="15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/> </svg>
+</svg>
 </defs>/* end glyphs */
 <style>/* inherit to force styles through use tags */
 svg path {
@@ -157,6 +166,16 @@ text.layer-key.tap, text.layer-key.hold { fill: #f9fafb; }
 text.layer-key.accent.sym-tap.tap, text.layer-key.accent.sym-hold.hold { fill: #93c5fd; }
 use.layer-key.glyph { color: #f9fafb; }
 use.layer-key.accent.glyph { color: #93c5fd; }
+/* Other layers: symbol big on top (dark blue), original label small below. */
+text.sym-label.tap {
+    fill: #1e3a8a;
+    font-family: -apple-system, "SF Pro Text", "Helvetica Neue", sans-serif;
+    font-weight: 300;
+    font-size: 19px;
+    transform: translateY(-3px);
+}
+text.sym-label.hold { fill: #57606a; font-size: 9px; }
+use.sym-label.glyph { color: #1e3a8a; transform: translateY(-3px); }
 </style>
 <g transform="translate(30, 0)" class="layer-Base">
 <text x="0" y="28" class="label" id="Base">Base:</text>

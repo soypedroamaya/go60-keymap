@@ -5,7 +5,9 @@ sym-tap / sym-hold (bigger text). On the Base layer they also get the
 class accent (colored by scripts/keymap-drawer.yaml), and keys that
 produce a symbol when held (home row mods and N -> Ñ) show both legends
 stacked and centered, with the class hrm. Keys that go to another layer
-get the class layer-key (dark background).
+get the class layer-key (dark background). On the other layers, text
+labels with a known symbol show the symbol big on top and the original
+label small below (class sym-label), while the symbols are being learned.
 Usage: python symbols.py <keymap.yaml> <keymap-drawer.yaml>  (edits keymap.yaml in place)
 """
 import sys
@@ -27,6 +29,24 @@ SYMBOLS = {
     "LALT": "⌥",
     "RALT": "⌥",
 }
+# Shifted US characters, for Programming's "Sft+X" labels.
+SHIFTED = {"1": "!", "2": "@", "3": "#", "4": "$", "5": "%", "6": "^", "7": "&",
+           "8": "*", "9": "(", "0": ")", "[": "{", "]": "}", "/": "?", ",": "<",
+           ".": ">", "-": "_", "=": "+", "'": '"', ";": ":", "`": "~", "\\": "|"}
+# Text labels outside Base -> symbol shown big; the label stays small below.
+LABEL_SYMBOLS = {
+    "LEFT": "←", "DOWN": "↓", "UP": "↑", "RIGHT": "→",
+    "HOME": "⇱", "END": "⇲", "PG UP": "⇞", "PG DN": "⇟", "CAPS": "⇪", "INS": "⎀",
+    "BRI DN": "☼−", "BRI UP": "☼+",
+    "PREV": "⏮\ufe0e", "NEXT": "⏭\ufe0e", "PP": "⏯\ufe0e",
+    "MUTE": "$$vol_mute$$", "VOL DN": "$$vol_down$$", "VOL UP": "$$vol_up$$",
+    "BT 0": "ᛒ0", "BT 1": "ᛒ1", "BT 2": "ᛒ2", "BT 3": "ᛒ3",
+    "BT CLR": "ᛒ✕", "BT CLR ALL": "ᛒ✕✕", "USB": "⌁",
+    "Boot": "⤓", "Reset": "↻",
+    "RGB TOG": "◐", "RGB EFF": "✺",
+    "RGB HUI": "H+", "RGB HUD": "H−", "RGB SAI": "S+", "RGB SAD": "S−",
+    "RGB BRI": "◉+", "RGB BRD": "◉−", "RGB SPI": "»+", "RGB SPD": "»−",
+}
 # Hold outputs that are not modifiers but still get the accent color.
 EXTRA_HOLD_SYMBOLS = {"Ñ"}
 SYMBOL_LEGENDS = set(SYMBOLS.values())
@@ -37,11 +57,25 @@ def is_symbol(legend):
     return isinstance(legend, str) and (legend in SYMBOL_LEGENDS or legend.startswith("$$"))
 
 
+def label_symbol(label):
+    if not isinstance(label, str):
+        return None
+    if label.startswith("Sft+") and label[4:] in SHIFTED:
+        return SHIFTED[label[4:]], "⇧" + label[4:]
+    if label in LABEL_SYMBOLS:
+        return LABEL_SYMBOLS[label], label
+    return None
+
+
 def convert(key, accent, layer_legends):
     key = dict(key) if isinstance(key, dict) else {"t": key}
     classes = [key["type"]] if key.get("type") else []
     if key.get("t") in layer_legends or key.get("h") in layer_legends:
         classes.append("layer-key")
+    elif not accent and "h" not in key and (found := label_symbol(key.get("t"))):
+        key["t"], key["h"] = found
+        key["type"] = " ".join(classes + ["sym-label"])
+        return key
     for field in ("t", "h"):
         if field in key:
             key[field] = SYMBOLS.get(key[field], key[field])

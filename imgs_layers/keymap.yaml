@@ -120,24 +120,44 @@ layers:
   - t: ''
   - t: '`'
   - t: ''
-  - t: Sft+4
+  - t: $
+    h: ⇧4
+    type: sym-label
   - t: ''
-  - t: Sft+6
-  - t: Sft+9
-  - t: Sft+0
+  - t: ^
+    h: ⇧6
+    type: sym-label
+  - t: (
+    h: ⇧9
+    type: sym-label
+  - t: )
+    h: ⇧0
+    type: sym-label
   - t: '-'
   - t: ''
   - t: ''
   - t: ''
   - t: ⇧
     type: sym-tap
-  - t: Sft+2
-  - t: Sft+3
-  - t: Sft+5
+  - t: '@'
+    h: ⇧2
+    type: sym-label
+  - t: '#'
+    h: ⇧3
+    type: sym-label
+  - t: '%'
+    h: ⇧5
+    type: sym-label
   - t: ''
-  - t: Sft+7
-  - t: Sft+[
-  - t: Sft+]
+  - t: '&'
+    h: ⇧7
+    type: sym-label
+  - t: '{'
+    h: ⇧[
+    type: sym-label
+  - t: '}'
+    h: ⇧]
+    type: sym-label
   - t: '='
   - t: ''''
   - t: ''
@@ -145,12 +165,18 @@ layers:
   - t: '`'
   - t: ''
   - t: ''
-  - t: Sft+/
+  - t: '?'
+    h: ⇧/
+    type: sym-label
   - t: ''
-  - t: Sft+8
+  - t: '*'
+    h: ⇧8
+    type: sym-label
   - t: '['
   - t: ']'
-  - t: Sft+1
+  - t: '!'
+    h: ⇧1
+    type: sym-label
   - t: \
   - t: ''
   - t: ▽
@@ -172,8 +198,12 @@ layers:
     type: trans
   - t: ▽
     type: trans
-  - t: Sft+,
-  - t: Sft+.
+  - t: <
+    h: ⇧,
+    type: sym-label
+  - t: '>'
+    h: ⇧.
+    type: sym-label
   Numbers:
   - t: ▽
     type: trans
@@ -310,11 +340,21 @@ layers:
   - t: ⇧
     type: sym-tap
   - t: ''
-  - t: LEFT
-  - t: DOWN
-  - t: UP
-  - t: RIGHT
-  - t: CAPS
+  - t: ←
+    h: LEFT
+    type: sym-label
+  - t: ↓
+    h: DOWN
+    type: sym-label
+  - t: ↑
+    h: UP
+    type: sym-label
+  - t: →
+    h: RIGHT
+    type: sym-label
+  - t: ⇪
+    h: CAPS
+    type: sym-label
   - t: ''
   - t: ''
   - t: ''
@@ -322,11 +362,21 @@ layers:
   - t: ''
   - t: ''
   - t: ''
-  - t: INS
-  - t: HOME
-  - t: PG DN
-  - t: PG UP
-  - t: END
+  - t: ⎀
+    h: INS
+    type: sym-label
+  - t: ⇱
+    h: HOME
+    type: sym-label
+  - t: ⇟
+    h: PG DN
+    type: sym-label
+  - t: ⇞
+    h: PG UP
+    type: sym-label
+  - t: ⇲
+    h: END
+    type: sym-label
   - t: ''
   - t: ▽
     type: trans
@@ -353,49 +403,104 @@ layers:
   - t: ▽
     type: trans
   Magic:
-  - t: BT CLR
-    type: held
-  - t: BRI DN
-  - t: BRI UP
-  - t: PREV
-  - t: NEXT
-  - t: PP
-  - t: MUTE
-  - t: VOL DN
-  - t: VOL UP
+  - t: ᛒ✕
+    type: held sym-label
+    h: BT CLR
+  - t: ☼−
+    h: BRI DN
+    type: sym-label
+  - t: ☼+
+    h: BRI UP
+    type: sym-label
+  - t: ⏮︎
+    h: PREV
+    type: sym-label
+  - t: ⏭︎
+    h: NEXT
+    type: sym-label
+  - t: ⏯︎
+    h: PP
+    type: sym-label
+  - t: $$vol_mute$$
+    h: MUTE
+    type: sym-label
+  - t: $$vol_down$$
+    h: VOL DN
+    type: sym-label
+  - t: $$vol_up$$
+    h: VOL UP
+    type: sym-label
   - t: ''
   - t: ''
-  - t: BT CLR ALL
-  - t: Boot
-  - t: RGB SPI
-  - t: RGB SAI
-  - t: RGB HUI
-  - t: RGB BRI
-  - t: RGB TOG
+  - t: ᛒ✕✕
+    h: BT CLR ALL
+    type: sym-label
+  - t: ⤓
+    h: Boot
+    type: sym-label
+  - t: »+
+    h: RGB SPI
+    type: sym-label
+  - t: S+
+    h: RGB SAI
+    type: sym-label
+  - t: H+
+    h: RGB HUI
+    type: sym-label
+  - t: ◉+
+    h: RGB BRI
+    type: sym-label
+  - t: ◐
+    h: RGB TOG
+    type: sym-label
   - t: ''
   - t: ''
   - t: ''
   - t: ''
   - t: ''
-  - t: Boot
-  - t: Reset
-  - t: RGB SPD
-  - t: RGB SAD
-  - t: RGB HUD
-  - t: RGB BRD
-  - t: RGB EFF
+  - t: ⤓
+    h: Boot
+    type: sym-label
+  - t: ↻
+    h: Reset
+    type: sym-label
+  - t: »−
+    h: RGB SPD
+    type: sym-label
+  - t: S−
+    h: RGB SAD
+    type: sym-label
+  - t: H−
+    h: RGB HUD
+    type: sym-label
+  - t: ◉−
+    h: RGB BRD
+    type: sym-label
+  - t: ✺
+    h: RGB EFF
+    type: sym-label
   - t: ''
   - t: ''
   - t: ''
   - t: ''
   - t: ''
-  - t: Reset
+  - t: ↻
+    h: Reset
+    type: sym-label
   - t: ''
   - t: ''
-  - t: BT 0
-  - t: BT 1
-  - t: BT 2
-  - t: BT 3
+  - t: ᛒ0
+    h: BT 0
+    type: sym-label
+  - t: ᛒ1
+    h: BT 1
+    type: sym-label
+  - t: ᛒ2
+    h: BT 2
+    type: sym-label
+  - t: ᛒ3
+    h: BT 3
+    type: sym-label
   - t: ''
   - t: ''
   - t: ''
@@ -404,12 +509,20 @@ layers:
   - t: Base
     h: toggle
     type: layer-key
-  - t: USB
+  - t: ⌁
+    h: USB
+    type: sym-label
   - t: ''
   - t: ''
-  - t: BT 0
-  - t: BT 1
-  - t: BT 3
+  - t: ᛒ0
+    h: BT 0
+    type: sym-label
+  - t: ᛒ1
+    h: BT 1
+    type: sym-label
+  - t: ᛒ3
+    h: BT 3
+    type: sym-label
   - t: ''
   - t: ''
   - t: ''
