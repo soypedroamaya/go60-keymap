@@ -18,7 +18,8 @@ Desde aquí se edita el layout; el Layout Editor web ya no es la fuente de verda
 
 ![Capa Base](imgs_layers/Base.svg)
 
-El resto, en [imgs_layers/](imgs_layers/).
+El resto, en [imgs_layers/](imgs_layers/). Cómo se conectan las capas
+(tri-layer, teclas transparentes, qué capa manda), en [docs/layers.md](docs/layers.md).
 
 ## Compilar
 

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" font-family="SFMono-Regular,Consolas,Liberation Mono,Menlo,monospace">
+  <!-- How the Go60 layers connect. Hand-drawn: update it when layer access changes. -->
+  <style>
+    .bg { fill: #ffffff; }
+    .layer { fill: #f6f8fa; stroke: #c9cccf; stroke-width: 1.5; }
+    .base { fill: #1f2937; stroke: #1f2937; }
+    .name { font-size: 22px; font-weight: bold; fill: #24292e; text-anchor: middle; }
+    .base-name { font-size: 26px; font-weight: bold; fill: #f9fafb; text-anchor: middle; }
+    .what { font-size: 13px; fill: #57606a; text-anchor: middle; }
+    .base-what { font-size: 13px; fill: #d1d5db; text-anchor: middle; }
+    .key { fill: #1f2937; }
+    .key-text { font-size: 14px; fill: #f9fafb; text-anchor: middle; }
+    .edge { stroke: #1e3a8a; stroke-width: 2; fill: none; marker-end: url(#arrow); }
+    .tri { stroke: #1e3a8a; stroke-width: 2; stroke-dasharray: 6 5; fill: none; marker-end: url(#arrow); }
+    .how { font-size: 13px; fill: #1e3a8a; text-anchor: middle; }
+    .how-end { text-anchor: end; }
+    .title { font-size: 20px; font-weight: bold; fill: #24292e; }
+    .note { font-size: 13px; fill: #24292e; }
+    .note-b { font-size: 13px; fill: #24292e; font-weight: bold; }
+  </style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10Z" fill="#1e3a8a"/>
+    </marker>
+  </defs>
+  <rect class="bg" width="960" height="600"/>
+  <text class="title" x="30" y="40">Cómo se llega a cada capa</text>
+  <text class="note" x="30" y="62">Todas son momentáneas: mantienes la tecla, sueltas y vuelves a Base.</text>
+
+  <!-- Base -->
+  <rect class="layer base" x="380" y="250" width="200" height="90" rx="14"/>
+  <text class="base-name" x="480" y="292">Base</text>
+  <text class="base-what" x="480" y="318">letras, ⌘ ⌥ ⌃ ⇧, Ñ</text>
+
+  <!-- NAV (left) -->
+  <rect class="layer" x="40" y="250" width="200" height="90" rx="14"/>
+  <text class="name" x="140" y="292">NAV</text>
+  <text class="what" x="140" y="318">flechas, Home/End, PgUp</text>
+  <path class="edge" d="M380 295H244"/>
+  <rect class="key" x="282" y="262" width="40" height="24" rx="5"/>
+  <text class="key-text" x="302" y="279">⌫</text>
+  <text class="how" x="310" y="312">mantener ⌫</text>
+  <text class="how" x="310" y="328">pulgar izq.</text>
+
+  <!-- Programming (top) -->
+  <rect class="layer" x="380" y="90" width="200" height="90" rx="14"/>
+  <text class="name" x="480" y="132">Programming</text>
+  <text class="what" x="480" y="158">( ) [ ] { } &lt; &gt; = - …</text>
+  <path class="edge" d="M480 250V184"/>
+  <rect class="key" x="496" y="200" width="44" height="24" rx="5"/>
+  <text class="key-text" x="518" y="217">&lt;/&gt;</text>
+  <text class="how how-end" x="466" y="210">mantener &lt;/&gt;</text>
+  <text class="how how-end" x="466" y="226">fila de abajo der.</text>
+
+  <!-- Numbers (right) -->
+  <rect class="layer" x="720" y="250" width="200" height="90" rx="14"/>
+  <text class="name" x="820" y="292">Numbers</text>
+  <text class="what" x="820" y="318">0–9, F1–F12</text>
+  <path class="edge" d="M580 295H716"/>
+  <rect class="key" x="628" y="262" width="44" height="24" rx="5"/>
+  <text class="key-text" x="650" y="279">123</text>
+  <text class="how" x="650" y="312">mantener 123</text>
+  <text class="how" x="650" y="328">pulgar der.</text>
+
+  <!-- Magic (bottom) -->
+  <rect class="layer" x="380" y="440" width="200" height="90" rx="14"/>
+  <text class="name" x="480" y="482">Magic</text>
+  <text class="what" x="480" y="508">Bluetooth, RGB, bootloader</text>
+  <path class="edge" d="M480 340V436"/>
+  <text class="how how-end" x="466" y="384">mantener ✦</text>
+  <text class="how how-end" x="466" y="400">meñique izq.</text>
+
+  <!-- Tri-layer: Programming + Numbers -> Magic -->
+  <path class="tri" d="M580 135H860Q880 135 880 155V340"/>
+  <path class="tri" d="M820 340V470Q820 485 805 485H584"/>
+  <text class="how" x="700" y="410">&lt;/&gt; + 123 a la vez</text>
+  <text class="how" x="700" y="426">(tri-layer)</text>
+
+  <!-- Pass-through note -->
+  <text class="note-b" x="30" y="565">Desde cualquier capa,</text>
+  <text class="note" x="205" y="565">⌫ (NAV), &lt;/&gt;, 123 y el espacio siguen funcionando: puedes combinar capas.</text>
+  <text class="note" x="30" y="587">Con dos capas activas, en cada tecla manda: Magic &gt; NAV &gt; Numbers &gt; Programming.</text>
+</svg>
