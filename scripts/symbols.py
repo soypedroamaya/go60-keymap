@@ -28,6 +28,9 @@ SYMBOLS = {
     "RCTRL": "⌃",
     "LALT": "⌥",
     "RALT": "⌥",
+    # keymap-drawer's names for the HYPER and MEH holds on V and R.
+    "Meh+LGUI": "✦",
+    "Ctl+Alt+LSHFT": "◆",
 }
 # Shifted US characters, for Programming's "Sft+X" labels.
 SHIFTED = {"1": "!", "2": "@", "3": "#", "4": "$", "5": "%", "6": "^", "7": "&",

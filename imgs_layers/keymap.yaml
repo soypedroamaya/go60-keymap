@@ -21,7 +21,10 @@ layers:
   - t: Q
   - t: W
   - t: E
-  - t: R
+  - t: 'R
+
+      ◆'
+    type: hrm accent
   - t: T
   - t: Y
   - t: U
@@ -70,7 +73,10 @@ layers:
   - t: Z
   - t: X
   - t: C
-  - t: V
+  - t: 'V
+
+      ✦'
+    type: hrm accent
   - t: B
   - t: 'N
 
