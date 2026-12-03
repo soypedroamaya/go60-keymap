@@ -1,18 +1,12 @@
 # keymap-drawer settings for the layer images (scripts/draw-layers.sh).
+# Modifier and editing-key symbols (⌘ ⌃ ⌥ ⇧ ⇥ ⎋ ↩ ⌫ ␣) come from scripts/symbols.py.
 parse_config:
   raw_binding_map:
     "&enye": "Ñ"
-    # Home row mods: macOS symbols for the held modifier.
-    "&htl_gui LGUI A": {t: A, h: "⌘"}
-    "&htl LALT S": {t: S, h: "⌥"}
-    "&htl LCTRL D": {t: D, h: "⌃"}
-    "&htl RCTRL K": {t: K, h: "⌃"}
-    "&htl RALT L": {t: L, h: "⌥"}
-    "&htl_gui RGUI SEMI": {t: ";", h: "⌘"}
-    "&rgb_ug_status_macro": "Magic"
-    "&mkp MB1": "Clic izq"
-    "&mkp MB2": "Clic der"
-    "&mkp MB3": "Clic medio"
+    "&magic LAYER_Magic 0": "$$magic_wand$$"
+    "&mkp MB1": "$$mouse_left$$"
+    "&mkp MB2": "$$mouse_right$$"
+    "&mkp MB3": "$$mouse_middle$$"
     "&bootloader": "Boot"
     "&sys_reset": "Reset"
     "&bt_0": "BT 0"
@@ -26,3 +20,39 @@ parse_config:
   trans_legend:
     t: "▽"
     type: trans
+
+draw_config:
+  glyph_tap_size: 26
+  # Glyphs use currentColor so CSS can paint them. keymap-drawer drops
+  # width/height attributes and forces <path> fill, so paths carry inline styles.
+  glyphs:
+    magic_wand: >-
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+      <line x1="4" y1="20" x2="14.5" y2="9.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+      <polygon points="18,1.5 19.2,4.8 22.5,6 19.2,7.2 18,10.5 16.8,7.2 13.5,6 16.8,4.8" fill="currentColor"/>
+      <circle cx="9.5" cy="4.5" r="1" fill="currentColor"/>
+      <circle cx="20.5" cy="14" r="1" fill="currentColor"/>
+      </svg>
+    mouse_left: >-
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+      <path d="M5 9A7 7 0 0 1 9.67 2.4V9Z" style="fill:currentColor;stroke:none"/>
+      <path d="M5 9V15A7 7 0 0 0 19 15V9A7 7 0 0 0 5 9ZM5 9H19M9.67 2.4V9M14.33 2.4V9" style="fill:none;stroke:currentColor;stroke-width:1.6;stroke-linejoin:round"/>
+      </svg>
+    mouse_middle: >-
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+      <path d="M9.67 2.4A7 7 0 0 1 14.33 2.4V9H9.67Z" style="fill:currentColor;stroke:none"/>
+      <path d="M5 9V15A7 7 0 0 0 19 15V9A7 7 0 0 0 5 9ZM5 9H19M9.67 2.4V9M14.33 2.4V9" style="fill:none;stroke:currentColor;stroke-width:1.6;stroke-linejoin:round"/>
+      </svg>
+    mouse_right: >-
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+      <path d="M14.33 2.4A7 7 0 0 1 19 9H14.33Z" style="fill:currentColor;stroke:none"/>
+      <path d="M5 9V15A7 7 0 0 0 19 15V9A7 7 0 0 0 5 9ZM5 9H19M9.67 2.4V9M14.33 2.4V9" style="fill:none;stroke:currentColor;stroke-width:1.6;stroke-linejoin:round"/>
+      </svg>
+  svg_extra_style: |
+    /* Keys whose legend is a symbol (classes from scripts/symbols.py). */
+    text.sym-tap.tap { font-size: 22px; }
+    text.sym-hold.hold { font-size: 15px; }
+    use.glyph { color: #24292e; }
+    /* Base layer: symbols in neon green, letters stay black. */
+    text.neon.sym-tap.tap, text.neon.sym-hold.hold { fill: #39ff14; }
+    use.neon.glyph { color: #39ff14; }

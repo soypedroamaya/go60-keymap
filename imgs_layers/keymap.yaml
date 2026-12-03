@@ -2,138 +2,151 @@ layout:
   zmk_keyboard: go60
 layers:
   Base:
-  - t: Magic
-    h: Magic
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ⇥
-  - Q
-  - W
-  - E
-  - R
-  - T
-  - Y
-  - U
-  - I
-  - O
-  - P
-  - ''
-  - ⎋
+  - t: $$magic_wand$$
+    type: sym-tap neon
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ⇥
+    type: sym-tap neon
+  - t: Q
+  - t: W
+  - t: E
+  - t: R
+  - t: T
+  - t: Y
+  - t: U
+  - t: I
+  - t: O
+  - t: P
+  - t: ''
+  - t: ⎋
+    type: sym-tap neon
   - t: A
     h: ⌘
+    type: sym-hold neon
   - t: S
     h: ⌥
+    type: sym-hold neon
   - t: D
     h: ⌃
+    type: sym-hold neon
   - t: F
     h: ⇧
-  - G
-  - H
+    type: sym-hold neon
+  - t: G
+  - t: H
   - t: J
     h: ⇧
+    type: sym-hold neon
   - t: K
     h: ⌃
+    type: sym-hold neon
   - t: L
     h: ⌥
+    type: sym-hold neon
   - t: ;
     h: ⌘
-  - ''''
-  - '`'
-  - Z
-  - X
-  - C
-  - V
-  - B
+    type: sym-hold neon
+  - t: ''''
+  - t: '`'
+  - t: Z
+  - t: X
+  - t: C
+  - t: V
+  - t: B
   - t: N
     h: Ñ
-  - M
-  - ','
-  - .
-  - /
-  - ''
-  - Clic medio
-  - Clic der
-  - Clic izq
-  - ␣
-  - Programming
-  - Numbers
-  - ⌥
-  - ↩
+  - t: M
+  - t: ','
+  - t: .
+  - t: /
+  - t: ''
+  - t: $$mouse_middle$$
+    type: sym-tap neon
+  - t: $$mouse_right$$
+    type: sym-tap neon
+  - t: $$mouse_left$$
+    type: sym-tap neon
+  - t: ␣
+    type: sym-tap neon
+  - t: Programming
+  - t: Numbers
+  - t: ⌥
+    type: sym-tap neon
+  - t: ↩
+    type: sym-tap neon
   - t: ⌫
     h: NAV
-  - ''
-  - ''
-  - ''
+    type: sym-tap neon
+  - t: ''
+  - t: ''
+  - t: ''
   Lower:
   - t: ▽
     type: trans
-  - ''
-  - ''
-  - ''
-  - ''
-  - HOME
-  - Sft+9
-  - KP NUM
-  - KP EQUAL
-  - KP SLASH
-  - KP MULTIPLY
-  - PRINTSCREEN
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: HOME
+  - t: Sft+9
+  - t: KP NUM
+  - t: KP EQUAL
+  - t: KP SLASH
+  - t: KP MULTIPLY
+  - t: PRINTSCREEN
   - t: ▽
     type: trans
-  - ''
-  - ''
-  - UP ARROW
-  - ''
-  - END
-  - Sft+0
-  - KP 7
-  - KP 8
-  - KP 9
-  - KP MINUS
-  - SCROLLLOCK
+  - t: ''
+  - t: ''
+  - t: UP ARROW
+  - t: ''
+  - t: END
+  - t: Sft+0
+  - t: KP 7
+  - t: KP 8
+  - t: KP 9
+  - t: KP MINUS
+  - t: SCROLLLOCK
   - t: ▽
     type: trans
-  - ''
-  - LEFT ARROW
-  - DOWN ARROW
-  - RIGHT ARROW
-  - PG UP
-  - Sft+5
-  - KP 4
-  - KP 5
-  - KP 6
-  - KP PLUS
-  - ''
+  - t: ''
+  - t: LEFT ARROW
+  - t: DOWN ARROW
+  - t: RIGHT ARROW
+  - t: PG UP
+  - t: Sft+5
+  - t: KP 4
+  - t: KP 5
+  - t: KP 6
+  - t: KP PLUS
+  - t: ''
   - t: ▽
     type: trans
-  - APP
-  - ''
-  - F11
-  - F12
-  - PG DN
-  - ','
-  - KP 1
-  - KP 2
-  - KP 3
-  - KP ENTER
+  - t: APP
+  - t: ''
+  - t: F11
+  - t: F12
+  - t: PG DN
+  - t: ','
+  - t: KP 1
+  - t: KP 2
+  - t: KP 3
+  - t: KP ENTER
   - t: ▽
     type: trans
-  - INS
-  - F11
-  - F12
-  - t: ▽
-    type: trans
-  - t: ▽
-    type: trans
+  - t: INS
+  - t: F11
+  - t: F12
   - t: ▽
     type: trans
   - t: ▽
@@ -142,198 +155,211 @@ layers:
     type: trans
   - t: ▽
     type: trans
-  - KP 0
-  - KP 0
-  - KP DOT
+  - t: ▽
+    type: trans
+  - t: ▽
+    type: trans
+  - t: KP 0
+  - t: KP 0
+  - t: KP DOT
   Magic:
   - t: BT CLR
-    type: held
-  - BRI DN
-  - BRI UP
-  - PREV
-  - NEXT
-  - PP
-  - MUTE
-  - VOL DN
-  - VOL UP
-  - ''
-  - ''
-  - BT CLR ALL
-  - Boot
-  - RGB SPI
-  - RGB SAI
-  - RGB HUI
-  - RGB BRI
-  - RGB TOG
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - Boot
-  - Reset
-  - RGB SPD
-  - RGB SAD
-  - RGB HUD
-  - RGB BRD
-  - RGB EFF
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - Reset
-  - ''
-  - ''
-  - BT 0
-  - BT 1
-  - BT 2
-  - BT 3
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
+  - t: BRI DN
+  - t: BRI UP
+  - t: PREV
+  - t: NEXT
+  - t: PP
+  - t: MUTE
+  - t: VOL DN
+  - t: VOL UP
+  - t: ''
+  - t: ''
+  - t: BT CLR ALL
+  - t: Boot
+  - t: RGB SPI
+  - t: RGB SAI
+  - t: RGB HUI
+  - t: RGB BRI
+  - t: RGB TOG
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: Boot
+  - t: Reset
+  - t: RGB SPD
+  - t: RGB SAD
+  - t: RGB HUD
+  - t: RGB BRD
+  - t: RGB EFF
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: Reset
+  - t: ''
+  - t: ''
+  - t: BT 0
+  - t: BT 1
+  - t: BT 2
+  - t: BT 3
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
   - t: Base
     h: toggle
-  - USB
-  - ''
-  - ''
-  - BT 0
-  - BT 1
-  - BT 3
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
+  - t: USB
+  - t: ''
+  - t: ''
+  - t: BT 0
+  - t: BT 1
+  - t: BT 3
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
   Programming:
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - '`'
-  - ''
-  - Sft+4
-  - ''
-  - Sft+6
-  - Sft+9
-  - Sft+0
-  - '-'
-  - ''
-  - ''
-  - ''
-  - LSHFT
-  - Sft+2
-  - Sft+3
-  - Sft+5
-  - ''
-  - Sft+7
-  - Sft+[
-  - Sft+]
-  - '='
-  - ''''
-  - ''
-  - ''
-  - '`'
-  - ''
-  - ''
-  - Sft+/
-  - ''
-  - Sft+8
-  - '['
-  - ']'
-  - Sft+1
-  - \
-  - ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: '`'
+  - t: ''
+  - t: Sft+4
+  - t: ''
+  - t: Sft+6
+  - t: Sft+9
+  - t: Sft+0
+  - t: '-'
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ⇧
+    type: sym-tap
+  - t: Sft+2
+  - t: Sft+3
+  - t: Sft+5
+  - t: ''
+  - t: Sft+7
+  - t: Sft+[
+  - t: Sft+]
+  - t: '='
+  - t: ''''
+  - t: ''
+  - t: ''
+  - t: '`'
+  - t: ''
+  - t: ''
+  - t: Sft+/
+  - t: ''
+  - t: Sft+8
+  - t: '['
+  - t: ']'
+  - t: Sft+1
+  - t: \
+  - t: ''
   - t: ▽
     type: trans
   - t: ▽
     type: trans
   - t: ▽
     type: trans
-  - LGUI
+  - t: ⌘
+    type: sym-tap
   - type: held
-  - LALT
-  - RALT
-  - RET
-  - Numbers
-  - ''
-  - Sft+,
-  - Sft+.
+  - t: ⌥
+    type: sym-tap
+  - t: ⌥
+    type: sym-tap
+  - t: ↩
+    type: sym-tap
+  - t: Numbers
+  - t: ''
+  - t: Sft+,
+  - t: Sft+.
   Gaming:
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - '-'
-  - '`'
-  - B
-  - N
-  - M
-  - ''''
-  - B
-  - N
-  - M
-  - ','
-  - .
-  - /
-  - T
-  - TAB
-  - Q
-  - W
-  - E
-  - R
-  - T
-  - Y
-  - U
-  - I
-  - O
-  - P
-  - G
-  - LSHFT
-  - A
-  - S
-  - D
-  - F
-  - G
-  - H
-  - J
-  - K
-  - L
-  - ;
-  - Z
-  - X
-  - C
-  - SPACE
-  - LALT
-  - LGUI
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: '-'
+  - t: '`'
+  - t: B
+  - t: N
+  - t: M
+  - t: ''''
+  - t: B
+  - t: N
+  - t: M
+  - t: ','
+  - t: .
+  - t: /
+  - t: T
+  - t: ⇥
+    type: sym-tap
+  - t: Q
+  - t: W
+  - t: E
+  - t: R
+  - t: T
+  - t: Y
+  - t: U
+  - t: I
+  - t: O
+  - t: P
+  - t: G
+  - t: ⇧
+    type: sym-tap
+  - t: A
+  - t: S
+  - t: D
+  - t: F
+  - t: G
+  - t: H
+  - t: J
+  - t: K
+  - t: L
+  - t: ;
+  - t: Z
+  - t: X
+  - t: C
+  - t: ␣
+    type: sym-tap
+  - t: ⌥
+    type: sym-tap
+  - t: ⌘
+    type: sym-tap
   - t: Base
     h: toggle
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
   Numbers:
   - t: ▽
     type: trans
@@ -365,45 +391,49 @@ layers:
     type: trans
   - t: ▽
     type: trans
-  - F7
-  - F8
-  - F9
+  - t: F7
+  - t: F8
+  - t: F9
   - t: ▽
     type: trans
-  - '7'
-  - '8'
-  - '9'
-  - t: ▽
-    type: trans
-  - t: ▽
-    type: trans
-  - t: ▽
-    type: trans
-  - LSHFT
-  - LALT
-  - F4
-  - F5
-  - F6
-  - t: ▽
-    type: trans
-  - '4'
-  - '5'
-  - '6'
-  - '0'
+  - t: '7'
+  - t: '8'
+  - t: '9'
   - t: ▽
     type: trans
   - t: ▽
     type: trans
-  - LGUI
-  - LCTRL
-  - F1
-  - F2
-  - F3
   - t: ▽
     type: trans
-  - '1'
-  - '2'
-  - '3'
+  - t: ⇧
+    type: sym-tap
+  - t: ⌥
+    type: sym-tap
+  - t: F4
+  - t: F5
+  - t: F6
+  - t: ▽
+    type: trans
+  - t: '4'
+  - t: '5'
+  - t: '6'
+  - t: '0'
+  - t: ▽
+    type: trans
+  - t: ▽
+    type: trans
+  - t: ⌘
+    type: sym-tap
+  - t: ⌃
+    type: sym-tap
+  - t: F1
+  - t: F2
+  - t: F3
+  - t: ▽
+    type: trans
+  - t: '1'
+  - t: '2'
+  - t: '3'
   - t: ▽
     type: trans
   - t: ▽
@@ -432,67 +462,72 @@ layers:
   - t: ▽
     type: trans
   NAV:
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - LGUI
-  - LALT
-  - LCTRL
-  - LSHFT
-  - ''
-  - LEFT
-  - DOWN
-  - UP
-  - RIGHT
-  - CAPS
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - INS
-  - HOME
-  - PG DN
-  - PG UP
-  - END
-  - ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ⌘
+    type: sym-tap
+  - t: ⌥
+    type: sym-tap
+  - t: ⌃
+    type: sym-tap
+  - t: ⇧
+    type: sym-tap
+  - t: ''
+  - t: LEFT
+  - t: DOWN
+  - t: UP
+  - t: RIGHT
+  - t: CAPS
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: INS
+  - t: HOME
+  - t: PG DN
+  - t: PG UP
+  - t: END
+  - t: ''
   - t: ▽
     type: trans
   - t: ▽
     type: trans
   - t: ▽
     type: trans
-  - ''
-  - ''
-  - ''
-  - ''
-  - RET
-  - t: BSPC
-    type: held
-  - ''
-  - ''
-  - ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ''
+  - t: ↩
+    type: sym-tap
+  - t: ⌫
+    type: held sym-tap
+  - t: ''
+  - t: ''
+  - t: ''

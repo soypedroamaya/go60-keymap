@@ -1,4 +1,18 @@
 <svg width="1040" height="468" viewBox="0 0 1040 468" class="keymap" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs>/* start glyphs */
+<svg id="magic_wand">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"> <line x1="4" y1="20" x2="14.5" y2="9.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/> <polygon points="18,1.5 19.2,4.8 22.5,6 19.2,7.2 18,10.5 16.8,7.2 13.5,6 16.8,4.8" fill="currentColor"/> <circle cx="9.5" cy="4.5" r="1" fill="currentColor"/> <circle cx="20.5" cy="14" r="1" fill="currentColor"/> </svg>
+</svg>
+<svg id="mouse_left">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"> <path d="M5 9A7 7 0 0 1 9.67 2.4V9Z" style="fill:currentColor;stroke:none"/> <path d="M5 9V15A7 7 0 0 0 19 15V9A7 7 0 0 0 5 9ZM5 9H19M9.67 2.4V9M14.33 2.4V9" style="fill:none;stroke:currentColor;stroke-width:1.6;stroke-linejoin:round"/> </svg>
+</svg>
+<svg id="mouse_middle">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"> <path d="M9.67 2.4A7 7 0 0 1 14.33 2.4V9H9.67Z" style="fill:currentColor;stroke:none"/> <path d="M5 9V15A7 7 0 0 0 19 15V9A7 7 0 0 0 5 9ZM5 9H19M9.67 2.4V9M14.33 2.4V9" style="fill:none;stroke:currentColor;stroke-width:1.6;stroke-linejoin:round"/> </svg>
+</svg>
+<svg id="mouse_right">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"> <path d="M14.33 2.4A7 7 0 0 1 19 9H14.33Z" style="fill:currentColor;stroke:none"/> <path d="M5 9V15A7 7 0 0 0 19 15V9A7 7 0 0 0 5 9ZM5 9H19M9.67 2.4V9M14.33 2.4V9" style="fill:none;stroke:currentColor;stroke-width:1.6;stroke-linejoin:round"/> </svg>
+</svg>
+</defs>/* end glyphs */
 <style>/* inherit to force styles through use tags */
 svg path {
     fill: inherit;
@@ -123,6 +137,14 @@ path.combo {
     visibility: hidden;
 }
 /* End Tabler Icons Cleanup */
+
+/* Keys whose legend is a symbol (classes from scripts/symbols.py). */
+text.sym-tap.tap { font-size: 22px; }
+text.sym-hold.hold { font-size: 15px; }
+use.glyph { color: #24292e; }
+/* Base layer: symbols in neon green, letters stay black. */
+text.neon.sym-tap.tap, text.neon.sym-hold.hold { fill: #39ff14; }
+use.neon.glyph { color: #39ff14; }
 </style>
 <g transform="translate(30, 0)" class="layer-Lower">
 <text x="0" y="28" class="label" id="Lower">Lower:</text>
