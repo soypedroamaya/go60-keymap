@@ -10,6 +10,15 @@ Desde aquí se edita el layout; el Layout Editor web ya no es la fuente de verda
 - `config/go60.keymap`: capas, home row mods, macros y trackpads.
 - `config/go60.conf`: opciones del firmware (por ejemplo, NKRO).
 - `config/default.nix`: compila las dos mitades y las une en un solo `go60.uf2`.
+- `imgs_layers/`: una imagen por capa (`Base.svg`, `NAV.svg`, ...) y
+  `all-layers.svg`, generadas por `scripts/draw-layers.sh` con
+  [keymap-drawer](https://github.com/caksoylar/keymap-drawer).
+
+## Capas
+
+![Capa Base](imgs_layers/Base.svg)
+
+El resto, en [imgs_layers/](imgs_layers/).
 
 ## Compilar
 
@@ -21,7 +30,9 @@ mitades.
 
 - **GitHub Actions:** cada push compila; el `go60.uf2` queda en
   *Actions → Build → Artifacts*.
-- **Local con Docker (Colima):** `./build.sh` deja `go60.uf2` en la carpeta.
+- **Local con Docker (Colima):** `./build.sh` deja `go60.uf2` en la carpeta
+  y regenera las imágenes de `imgs_layers/`. Para regenerar solo las
+  imágenes: `./scripts/draw-layers.sh`.
 
 ## Cargar el firmware
 
