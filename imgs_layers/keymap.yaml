@@ -91,15 +91,14 @@ layers:
   - t: </>
     type: layer-key
   - t: ''
-  - t: ⌥
-    type: sym-tap accent
+  - t: '123'
+    type: layer-key
   - t: ↩
     type: sym-tap accent
   - t: ⌫
     h: ←↓↑→
     type: layer-key sym-tap accent
-  - t: '123'
-    type: layer-key
+  - t: ''
   - t: ␣
     type: sym-tap accent
   - t: ␣
@@ -165,8 +164,8 @@ layers:
   - type: held
   - t: ⌥
     type: sym-tap
-  - t: ⌥
-    type: sym-tap
+  - t: ▽
+    type: trans
   - t: ↩
     type: sym-tap
   - t: ▽
@@ -265,13 +264,13 @@ layers:
     type: trans
   - t: ▽
     type: trans
-  - t: ▽
-    type: trans
-  - t: ▽
-    type: trans
-  - t: ▽
-    type: trans
   - type: held
+  - t: ▽
+    type: trans
+  - t: ▽
+    type: trans
+  - t: ▽
+    type: trans
   - t: ▽
     type: trans
   - t: ▽

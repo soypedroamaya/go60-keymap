@@ -477,7 +477,7 @@
               &kp ESC  &htl_gui LGUI A  &htl LALT S  &htl LCTRL D  &htk LSHFT F   &kp G                                                                  &kp H  &htk RSHFT J           &htl RCTRL K        &htl RALT L  &htl_gui RGUI SEMI  &kp SQT
             &kp GRAVE            &kp Z        &kp X         &kp C         &kp V   &kp B                                                       &ht_enye 0 N         &kp M              &kp COMMA            &kp DOT            &kp FSLH    &none
                                            &mkp MB3      &mkp MB2      &mkp MB1                                                                                        &none  &mo LAYER_Programming              &none
-                                                                                         &kp RALT  &kp RET  &ht LAYER_NAV BSPC   &mo LAYER_Numbers   &kp SPACE   &kp SPACE
+                                                                                         &mo LAYER_Numbers  &kp RET  &ht LAYER_NAV BSPC   &none   &kp SPACE   &kp SPACE
             >;
         };
 
@@ -488,7 +488,7 @@
   &none  &kp LSHFT  &kp LS(N2)  &kp LS(N3)    &kp LS(N5)   &none                                                                            &kp LS(N7)  &kp LS(LBKT)  &kp LS(RBKT)   &kp EQUAL   &kp SQT   &none
   &none  &kp GRAVE       &none       &none  &kp LS(FSLH)   &none                                                                            &kp LS(N8)      &kp LBKT      &kp RBKT  &kp LS(N1)  &kp BSLH   &none
                         &trans      &trans        &trans                                                                                                    &kp LGUI        &trans    &kp LALT
-                                                                  &kp RALT  &kp RET             &trans  &trans  &kp LS(COMMA)  &kp LS(DOT)
+                                                                    &trans  &kp RET             &trans  &trans  &kp LS(COMMA)  &kp LS(DOT)
             >;
         };
 

@@ -381,9 +381,9 @@ use.layer-key.accent.glyph { color: #93c5fd; }
 <g transform="translate(840, 252)" class="key keypos-53">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 </g>
-<g transform="translate(312, 263) rotate(12.5)" class="key sym-tap accent keypos-54">
-<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key sym-tap accent"/>
-<text x="0" y="0" class="key sym-tap accent tap">⌥</text>
+<g transform="translate(312, 263) rotate(12.5)" class="key layer-key keypos-54">
+<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key layer-key"/>
+<text x="0" y="0" class="key layer-key tap">123</text>
 </g>
 <g transform="translate(372, 284) rotate(25.0)" class="key sym-tap accent keypos-55">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key sym-tap accent"/>
@@ -394,9 +394,8 @@ use.layer-key.accent.glyph { color: #93c5fd; }
 <text x="0" y="0" class="key layer-key sym-tap accent tap">⌫</text>
 <text x="0" y="24" class="key layer-key sym-tap accent hold">←↓↑→</text>
 </g>
-<g transform="translate(552, 314) rotate(-37.0)" class="key layer-key keypos-57">
-<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key layer-key"/>
-<text x="0" y="0" class="key layer-key tap">123</text>
+<g transform="translate(552, 314) rotate(-37.0)" class="key keypos-57">
+<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 </g>
 <g transform="translate(606, 282) rotate(-25.0)" class="key sym-tap accent keypos-58">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key sym-tap accent"/>
