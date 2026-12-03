@@ -31,40 +31,61 @@ en [docs/flashing.md](docs/flashing.md).
 
 ---
 
-# MoErgo Go60 Custom Configuration for ZMK
+# Configuración personalizada de ZMK para el MoErgo Go60
 
-![MoErgo Logo](moergo_logo.png)
+![Logo de MoErgo](moergo_logo.png)
 
-This repo is the official ZMK configuration of the MoErgo Go60 wireless split keyboard. Use it to develop your own keymap and easily build your own ZMK firmware to run on your Go60.
+Este repositorio parte de la configuración oficial de ZMK para el MoErgo Go60,
+el teclado partido inalámbrico. Sirve para desarrollar tu propio keymap y
+compilar fácilmente tu propio firmware ZMK para el Go60.
 
-**NOTE: You can also customize the layout of your Go60 keyboard with the Go60 Layout Editor webapp. For most users Go60 Layout Editor is the recommended and simpler option. More information is available at the official MoErgo Go60 Support site (see resources below).**
+**NOTA: también puedes personalizar el layout del Go60 con el Go60 Layout
+Editor, una aplicación web. Para la mayoría de los usuarios es la opción
+recomendada y más sencilla. Hay más información en el sitio oficial de soporte
+del Go60 de MoErgo (ver recursos abajo).**
 
-These steps will get you using your keymap on your keyboard in the fastest time possible. It uses the GitHub Actions feature to build your firmware online.
+Estos pasos te permiten usar tu keymap en el teclado lo más rápido posible.
+Usan GitHub Actions para compilar el firmware en línea.
 
-If you are looking to dig deeper into ZMK and develop new functionality, it is recommended to follow the steps of installing ZMK as found on the official ZMK documentation site (linked below).
+Si quieres profundizar en ZMK y desarrollar funciones nuevas, se recomienda
+instalar ZMK siguiendo la documentación oficial de ZMK (enlazada abajo).
 
-## Resources
-- The [official MoErgo Go60 Support](https://moergo.com/go60-support) web site. Go60 documentation and other technical resources.
-- The [official MoErgo Discord Server](https://moergo.com/discord). Instant conversations with other Go60 users.
+## Recursos
 
-- The [official ZMK Documentation](https://zmk.dev/docs) web site. Find the answers to many of your questions about ZMK Firmware.
-- The [official ZMK Discord Server](https://discord.gg/8cfMkQksSB). Instant conversations with other ZMK developers and users. Great technical resource!
+- El sitio oficial de [soporte del Go60 de MoErgo](https://moergo.com/go60-support): documentación del Go60 y otros recursos técnicos.
+- El [servidor oficial de Discord de MoErgo](https://moergo.com/discord): conversaciones al instante con otros usuarios del Go60.
 
-- The [official MoErgo ZMK Distribution](https://github.com/moergo-sc/zmk). Repository for ZMK firmware customized for Go60 and Glove80.
+- La [documentación oficial de ZMK](https://zmk.dev/docs): respuestas a muchas de tus preguntas sobre el firmware ZMK.
+- El [servidor oficial de Discord de ZMK](https://discord.gg/8cfMkQksSB): conversaciones al instante con otros desarrolladores y usuarios de ZMK. ¡Un gran recurso técnico!
 
-## Instructions
-1. Log into, or sign up for, your personal GitHub account.
-2. Create your own repository using this repository as a template ([instructions](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template)) and check it out on your local computer.
-3. Edit the keymap file(s) to suit your needs
-4. Commit and push your changes to your personal repo. Upon pushing it, GitHub Actions will start building a new version of your firmware with the updated keymap.
+- La [distribución oficial de ZMK de MoErgo](https://github.com/moergo-sc/zmk): repositorio del firmware ZMK adaptado para el Go60 y el Glove80.
 
-## Firmware Files
-To locate your firmware files and reflash your Go60...
-1. log into GitHub and navigate to your personal config repository you just uploaded your keymap changes to.
-2. Click "Actions" in the main navigation, and in the left navigation click the "Build" link.
-3. Select the desired workflow run in the centre area of the page (based on date and time of the build you wish to use). You can also start a new build from this page by clicking the "Run workflow" button.
-4. After clicking the desired workflow run, you should be presented with a section at the bottom of the page called "Artifacts". This section contains the results of your build, in a file called "go60.uf2"
-5. Download the go60.uf2
-6. Flash the firmware to Go60 according to the user documentation on the official Go60 Support website (linked above)
+## Instrucciones
 
-Your keyboard is now ready to use.
+1. Inicia sesión en tu cuenta personal de GitHub, o créate una.
+2. Crea tu propio repositorio usando este como plantilla
+   ([instrucciones](https://docs.github.com/es/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template))
+   y clónalo en tu computadora.
+3. Edita los archivos del keymap según lo que necesites.
+4. Haz commit y push de tus cambios a tu repositorio. Al hacer push, GitHub
+   Actions empieza a compilar una versión nueva del firmware con el keymap
+   actualizado.
+
+## Archivos del firmware
+
+Para encontrar el firmware y volver a cargarlo en el Go60:
+
+1. Inicia sesión en GitHub y entra al repositorio de configuración al que
+   acabas de subir los cambios del keymap.
+2. Haz clic en "Actions" en la navegación principal y, en la navegación de la
+   izquierda, en "Build".
+3. Elige la ejecución que quieras en el centro de la página (según la fecha y
+   hora de la compilación). Desde esta página también puedes lanzar una
+   compilación nueva con el botón "Run workflow".
+4. Al abrir la ejecución, abajo de la página aparece la sección "Artifacts".
+   Ahí está el resultado de la compilación, en un archivo llamado `go60.uf2`.
+5. Descarga `go60.uf2`.
+6. Carga el firmware en el Go60 siguiendo [docs/flashing.md](docs/flashing.md)
+   o la documentación del sitio oficial de soporte del Go60 (enlazado arriba).
+
+Tu teclado ya está listo para usar.

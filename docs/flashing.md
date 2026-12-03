@@ -3,11 +3,11 @@
 Cómo cargar `go60.uf2` en las dos mitades del Go60 y, después, dejar las dos
 mitades con la configuración de fábrica para que se vuelvan a emparejar bien.
 
-Fuente: documentación oficial de MoErgo (diciembre de 2026):
+Fuente: documentación oficial de MoErgo, en inglés (diciembre de 2026):
 
-- [Loading new ZMK firmware onto your Go60](https://docs.moergo.com/go60-user-guide/customizing-key-layout/#loading-new-zmk-firmware-onto-your-go60)
-- [Configuration factory reset and re-pairing left and right halves](https://docs.moergo.com/go60-user-guide/troubleshooting/)
-- [Troubleshooting FAQs](https://docs.moergo.com/go60-troubleshooting-faqs/)
+- [Cargar un firmware ZMK nuevo en el Go60](https://docs.moergo.com/go60-user-guide/customizing-key-layout/#loading-new-zmk-firmware-onto-your-go60)
+- [Reset de fábrica de la configuración y re-emparejamiento de las dos mitades](https://docs.moergo.com/go60-user-guide/troubleshooting/)
+- [Preguntas frecuentes de solución de problemas](https://docs.moergo.com/go60-troubleshooting-faqs/)
 
 ## Cómo se nombran las teclas
 
