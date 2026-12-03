@@ -4,7 +4,7 @@ layers:
   Base:
   - t: $$magic_wand$$
     h: Magic
-    type: sym-tap accent
+    type: layer-key sym-tap accent
   - t: ''
   - t: ''
   - t: ''
@@ -90,89 +90,19 @@ layers:
   - t: ␣
     type: sym-tap accent
   - t: </>
+    type: layer-key
   - t: '123'
+    type: layer-key
   - t: ⌥
     type: sym-tap accent
   - t: ↩
     type: sym-tap accent
   - t: ⌫
     h: ←↓↑→
-    type: sym-tap accent
+    type: layer-key sym-tap accent
   - t: ''
   - t: ''
   - t: ''
-  Lower:
-  - t: ▽
-    type: trans
-  - t: ''
-  - t: ''
-  - t: ''
-  - t: ''
-  - t: HOME
-  - t: Sft+9
-  - t: KP NUM
-  - t: KP EQUAL
-  - t: KP SLASH
-  - t: KP MULTIPLY
-  - t: PRINTSCREEN
-  - t: ▽
-    type: trans
-  - t: ''
-  - t: ''
-  - t: UP ARROW
-  - t: ''
-  - t: END
-  - t: Sft+0
-  - t: KP 7
-  - t: KP 8
-  - t: KP 9
-  - t: KP MINUS
-  - t: SCROLLLOCK
-  - t: ▽
-    type: trans
-  - t: ''
-  - t: LEFT ARROW
-  - t: DOWN ARROW
-  - t: RIGHT ARROW
-  - t: PG UP
-  - t: Sft+5
-  - t: KP 4
-  - t: KP 5
-  - t: KP 6
-  - t: KP PLUS
-  - t: ''
-  - t: ▽
-    type: trans
-  - t: APP
-  - t: ''
-  - t: F11
-  - t: F12
-  - t: PG DN
-  - t: ','
-  - t: KP 1
-  - t: KP 2
-  - t: KP 3
-  - t: KP ENTER
-  - t: ▽
-    type: trans
-  - t: INS
-  - t: F11
-  - t: F12
-  - t: ▽
-    type: trans
-  - t: ▽
-    type: trans
-  - t: ▽
-    type: trans
-  - t: ▽
-    type: trans
-  - t: ▽
-    type: trans
-  - t: ▽
-    type: trans
-  - t: KP 0
-  - t: KP 0
-  - t: KP DOT
   Magic:
   - t: BT CLR
     type: held
@@ -224,6 +154,7 @@ layers:
   - t: ''
   - t: Base
     h: toggle
+    type: layer-key
   - t: USB
   - t: ''
   - t: ''
@@ -302,76 +233,10 @@ layers:
   - t: ↩
     type: sym-tap
   - t: '123'
+    type: layer-key
   - t: ''
   - t: Sft+,
   - t: Sft+.
-  Gaming:
-  - t: ''
-  - t: ''
-  - t: ''
-  - t: ''
-  - t: ''
-  - t: ''
-  - t: ''
-  - t: ''
-  - t: ''
-  - t: ''
-  - t: ''
-  - t: ''
-  - t: '-'
-  - t: '`'
-  - t: B
-  - t: N
-  - t: M
-  - t: ''''
-  - t: B
-  - t: N
-  - t: M
-  - t: ','
-  - t: .
-  - t: /
-  - t: T
-  - t: ⇥
-    type: sym-tap
-  - t: Q
-  - t: W
-  - t: E
-  - t: R
-  - t: T
-  - t: Y
-  - t: U
-  - t: I
-  - t: O
-  - t: P
-  - t: G
-  - t: ⇧
-    type: sym-tap
-  - t: A
-  - t: S
-  - t: D
-  - t: F
-  - t: G
-  - t: H
-  - t: J
-  - t: K
-  - t: L
-  - t: ;
-  - t: Z
-  - t: X
-  - t: C
-  - t: ␣
-    type: sym-tap
-  - t: ⌥
-    type: sym-tap
-  - t: ⌘
-    type: sym-tap
-  - t: Base
-    h: toggle
-  - t: ''
-  - t: ''
-  - t: ''
-  - t: ''
-  - t: ''
   Numbers:
   - t: ▽
     type: trans

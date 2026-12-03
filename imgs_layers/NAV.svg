@@ -151,6 +151,12 @@ text.accent.sym-tap.tap, text.accent.sym-hold.hold, text.hrm tspan + tspan {
 use.accent.glyph { color: #1e3a8a; }
 /* Keys that produce a symbol when held: letter and symbol stacked, bigger. */
 text.hrm.tap { font-size: 18px; transform: translateY(3px); }
+/* Keys that go to another layer: dark background, light legends. */
+rect.key.layer-key { fill: #1f2937; }
+text.layer-key.tap, text.layer-key.hold { fill: #f9fafb; }
+text.layer-key.accent.sym-tap.tap, text.layer-key.accent.sym-hold.hold { fill: #93c5fd; }
+use.layer-key.glyph { color: #f9fafb; }
+use.layer-key.accent.glyph { color: #93c5fd; }
 </style>
 <g transform="translate(30, 0)" class="layer-NAV">
 <text x="0" y="28" class="label" id="NAV">NAV:</text>

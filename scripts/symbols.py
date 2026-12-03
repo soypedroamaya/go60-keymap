@@ -4,8 +4,9 @@ Every layer gets the symbols; keys showing a symbol get the CSS classes
 sym-tap / sym-hold (bigger text). On the Base layer they also get the
 class accent (colored by scripts/keymap-drawer.yaml), and keys that
 produce a symbol when held (home row mods and N -> Ñ) show both legends
-stacked and centered, with the class hrm.
-Usage: python symbols.py <keymap.yaml>  (edits the file in place)
+stacked and centered, with the class hrm. Keys that go to another layer
+get the class layer-key (dark background).
+Usage: python symbols.py <keymap.yaml> <keymap-drawer.yaml>  (edits keymap.yaml in place)
 """
 import sys
 
@@ -36,9 +37,11 @@ def is_symbol(legend):
     return isinstance(legend, str) and (legend in SYMBOL_LEGENDS or legend.startswith("$$"))
 
 
-def convert(key, accent):
+def convert(key, accent, layer_legends):
     key = dict(key) if isinstance(key, dict) else {"t": key}
     classes = [key["type"]] if key.get("type") else []
+    if key.get("t") in layer_legends or key.get("h") in layer_legends:
+        classes.append("layer-key")
     for field in ("t", "h"):
         if field in key:
             key[field] = SYMBOLS.get(key[field], key[field])
@@ -52,18 +55,21 @@ def convert(key, accent):
             classes.append("sym-tap")
         if is_symbol(hold):
             classes.append("sym-hold")
-    if accent and classes and classes != [key.get("type")]:
+    if accent and any(c in ("hrm", "sym-tap", "sym-hold") for c in classes):
         classes.append("accent")
     if classes:
         key["type"] = " ".join(classes)
     return key
 
 
-def main(path):
+def main(path, config_path):
     with open(path, encoding="utf-8") as f:
         keymap = yaml.safe_load(f)
+    with open(config_path, encoding="utf-8") as f:
+        legend_map = yaml.safe_load(f)["parse_config"].get("layer_legend_map", {})
+    layer_legends = set(keymap["layers"]) | set(legend_map.values())
     layers = {
-        name: [convert(key, name == ACCENT_LAYER) for key in keys]
+        name: [convert(key, name == ACCENT_LAYER, layer_legends) for key in keys]
         for name, keys in keymap["layers"].items()
     }
     keymap["layers"] = layers
@@ -72,6 +78,6 @@ def main(path):
 
 
 if __name__ == "__main__":
-    if len(sys.argv) != 2:
-        sys.exit("usage: python symbols.py <keymap.yaml>")
-    main(sys.argv[1])
+    if len(sys.argv) != 3:
+        sys.exit("usage: python symbols.py <keymap.yaml> <keymap-drawer.yaml>")
+    main(sys.argv[1], sys.argv[2])
